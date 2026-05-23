@@ -1,0 +1,1855 @@
+./contracts/contracts/bancor/BancorFormula.sol-207-    function calculatePurchaseReturn(
+./contracts/contracts/bancor/BancorFormula.sol-208-        uint256 _supply,
+./contracts/contracts/bancor/BancorFormula.sol-209-        uint256 _reserveBalance,
+./contracts/contracts/bancor/BancorFormula.sol-210-        uint32 _reserveRatio,
+./contracts/contracts/bancor/BancorFormula.sol-211-        uint256 _depositAmount
+--
+./contracts/contracts/bancor/BancorFormula.sol-247-    function calculateSaleReturn(
+./contracts/contracts/bancor/BancorFormula.sol-248-        uint256 _supply,
+./contracts/contracts/bancor/BancorFormula.sol-249-        uint256 _reserveBalance,
+./contracts/contracts/bancor/BancorFormula.sol-250-        uint32 _reserveRatio,
+./contracts/contracts/bancor/BancorFormula.sol-251-        uint256 _sellAmount
+--
+./contracts/contracts/bancor/BancorFormula.sol-298-        uint256 _fromReserveBalance,
+./contracts/contracts/bancor/BancorFormula.sol-299-        uint32 _fromReserveRatio,
+./contracts/contracts/bancor/BancorFormula.sol-300-        uint256 _toReserveBalance,
+./contracts/contracts/bancor/BancorFormula.sol-301-        uint32 _toReserveRatio,
+./contracts/contracts/bancor/BancorFormula.sol-302-        uint256 _amount
+--
+./contracts/contracts/bancor/BancorFormula.sol-341-    function calculateFundCost(
+./contracts/contracts/bancor/BancorFormula.sol-342-        uint256 _supply,
+./contracts/contracts/bancor/BancorFormula.sol-343-        uint256 _reserveBalance,
+./contracts/contracts/bancor/BancorFormula.sol-344-        uint32 _totalRatio,
+./contracts/contracts/bancor/BancorFormula.sol-345-        uint256 _amount
+--
+./contracts/contracts/bancor/BancorFormula.sol-378-    function calculateLiquidateReturn(
+./contracts/contracts/bancor/BancorFormula.sol-379-        uint256 _supply,
+./contracts/contracts/bancor/BancorFormula.sol-380-        uint256 _reserveBalance,
+./contracts/contracts/bancor/BancorFormula.sol-381-        uint32 _totalRatio,
+./contracts/contracts/bancor/BancorFormula.sol-382-        uint256 _amount
+--
+./contracts/contracts/bancor/BancorFormula.sol-776-        uint256 _fromConnectorBalance,
+./contracts/contracts/bancor/BancorFormula.sol-777-        uint32 _fromConnectorWeight,
+./contracts/contracts/bancor/BancorFormula.sol-778-        uint256 _toConnectorBalance,
+./contracts/contracts/bancor/BancorFormula.sol-779-        uint32 _toConnectorWeight,
+./contracts/contracts/bancor/BancorFormula.sol-780-        uint256 _amount
+--
+./contracts/contracts/curation/Curation.sol-93-        address _bondingCurve,
+./contracts/contracts/curation/Curation.sol-94-        address _curationTokenMaster,
+./contracts/contracts/curation/Curation.sol-95-        uint32 _defaultReserveRatio,
+./contracts/contracts/curation/Curation.sol-96-        uint32 _curationTaxPercentage,
+./contracts/contracts/curation/Curation.sol-97-        uint256 _minimumCurationDeposit
+./contracts/contracts/curation/Curation.sol:98:    ) external onlyImpl initializer {
+--
+./contracts/contracts/curation/Curation.sol-171-     */
+./contracts/contracts/curation/Curation.sol-172-    function mint(
+./contracts/contracts/curation/Curation.sol-173-        bytes32 _subgraphDeploymentID,
+./contracts/contracts/curation/Curation.sol-174-        uint256 _tokensIn,
+./contracts/contracts/curation/Curation.sol-175-        uint256 _signalOutMin
+./contracts/contracts/curation/Curation.sol:176:    ) external override notPartialPaused returns (uint256, uint256) {
+--
+./contracts/contracts/curation/Curation.sol-228-     */
+./contracts/contracts/curation/Curation.sol-229-    function burn(
+./contracts/contracts/curation/Curation.sol-230-        bytes32 _subgraphDeploymentID,
+./contracts/contracts/curation/Curation.sol-231-        uint256 _signalIn,
+./contracts/contracts/curation/Curation.sol-232-        uint256 _tokensOutMin
+./contracts/contracts/curation/Curation.sol:233:    ) external override notPartialPaused returns (uint256) {
+--
+./contracts/contracts/curation/Curation.sol-314-     * @return Amount of tokens that will be burned as curation tax
+./contracts/contracts/curation/Curation.sol-315-     */
+./contracts/contracts/curation/Curation.sol-316-    function tokensToSignal(
+./contracts/contracts/curation/Curation.sol-317-        bytes32 _subgraphDeploymentID,
+./contracts/contracts/curation/Curation.sol-318-        uint256 _tokensIn
+--
+./contracts/contracts/discovery/erc1056/EthereumDIDRegistry.sol-228-        bytes32 sigR,
+./contracts/contracts/discovery/erc1056/EthereumDIDRegistry.sol-229-        bytes32 sigS,
+./contracts/contracts/discovery/erc1056/EthereumDIDRegistry.sol-230-        bytes32 delegateType,
+./contracts/contracts/discovery/erc1056/EthereumDIDRegistry.sol-231-        address delegate,
+./contracts/contracts/discovery/erc1056/EthereumDIDRegistry.sol-232-        uint256 validity
+./contracts/contracts/discovery/erc1056/EthereumDIDRegistry.sol:233:    ) public {
+--
+./contracts/contracts/discovery/erc1056/EthereumDIDRegistry.sol-291-        uint8 sigV,
+./contracts/contracts/discovery/erc1056/EthereumDIDRegistry.sol-292-        bytes32 sigR,
+./contracts/contracts/discovery/erc1056/EthereumDIDRegistry.sol-293-        bytes32 sigS,
+./contracts/contracts/discovery/erc1056/EthereumDIDRegistry.sol-294-        bytes32 delegateType,
+./contracts/contracts/discovery/erc1056/EthereumDIDRegistry.sol-295-        address delegate
+./contracts/contracts/discovery/erc1056/EthereumDIDRegistry.sol:296:    ) public {
+--
+./contracts/contracts/discovery/erc1056/EthereumDIDRegistry.sol-356-        bytes32 sigR,
+./contracts/contracts/discovery/erc1056/EthereumDIDRegistry.sol-357-        bytes32 sigS,
+./contracts/contracts/discovery/erc1056/EthereumDIDRegistry.sol-358-        bytes32 name,
+./contracts/contracts/discovery/erc1056/EthereumDIDRegistry.sol-359-        bytes memory value,
+./contracts/contracts/discovery/erc1056/EthereumDIDRegistry.sol-360-        uint256 validity
+./contracts/contracts/discovery/erc1056/EthereumDIDRegistry.sol:361:    ) public {
+--
+./contracts/contracts/discovery/erc1056/EthereumDIDRegistry.sol-416-        uint8 sigV,
+./contracts/contracts/discovery/erc1056/EthereumDIDRegistry.sol-417-        bytes32 sigR,
+./contracts/contracts/discovery/erc1056/EthereumDIDRegistry.sol-418-        bytes32 sigS,
+./contracts/contracts/discovery/erc1056/EthereumDIDRegistry.sol-419-        bytes32 name,
+./contracts/contracts/discovery/erc1056/EthereumDIDRegistry.sol-420-        bytes memory value
+./contracts/contracts/discovery/erc1056/EthereumDIDRegistry.sol:421:    ) public {
+--
+./contracts/contracts/discovery/GNS.sol-249-    function setDefaultName(
+./contracts/contracts/discovery/GNS.sol-250-        address _graphAccount,
+./contracts/contracts/discovery/GNS.sol-251-        uint8 _nameSystem,
+./contracts/contracts/discovery/GNS.sol-252-        bytes32 _nameIdentifier,
+./contracts/contracts/discovery/GNS.sol-253-        string calldata _name
+./contracts/contracts/discovery/GNS.sol:254:    ) external override {
+--
+./contracts/contracts/discovery/GNS.sol-260-     * @inheritdoc IGNS
+./contracts/contracts/discovery/GNS.sol-261-     */
+./contracts/contracts/discovery/GNS.sol-262-    function updateSubgraphMetadata(
+./contracts/contracts/discovery/GNS.sol-263-        uint256 _subgraphID,
+./contracts/contracts/discovery/GNS.sol-264-        bytes32 _subgraphMetadata
+./contracts/contracts/discovery/GNS.sol:265:    ) external override onlySubgraphAuth(_subgraphID) {
+--
+./contracts/contracts/discovery/GNS.sol-271-     */
+./contracts/contracts/discovery/GNS.sol-272-    function publishNewSubgraph(
+./contracts/contracts/discovery/GNS.sol-273-        bytes32 _subgraphDeploymentID,
+./contracts/contracts/discovery/GNS.sol-274-        bytes32 _versionMetadata,
+./contracts/contracts/discovery/GNS.sol-275-        bytes32 _subgraphMetadata
+./contracts/contracts/discovery/GNS.sol:276:    ) external override notPaused {
+--
+./contracts/contracts/discovery/GNS.sol-300-     */
+./contracts/contracts/discovery/GNS.sol-301-    function publishNewVersion(
+./contracts/contracts/discovery/GNS.sol-302-        uint256 _subgraphID,
+./contracts/contracts/discovery/GNS.sol-303-        bytes32 _subgraphDeploymentID,
+./contracts/contracts/discovery/GNS.sol-304-        bytes32 _versionMetadata
+./contracts/contracts/discovery/GNS.sol:305:    ) external virtual override notPaused onlySubgraphAuth(_subgraphID) {
+--
+./contracts/contracts/discovery/GNS.sol-386-     */
+./contracts/contracts/discovery/GNS.sol-387-    function mintSignal(
+./contracts/contracts/discovery/GNS.sol-388-        uint256 _subgraphID,
+./contracts/contracts/discovery/GNS.sol-389-        uint256 _tokensIn,
+./contracts/contracts/discovery/GNS.sol-390-        uint256 _nSignalOutMin
+./contracts/contracts/discovery/GNS.sol:391:    ) external override notPartialPaused {
+--
+./contracts/contracts/discovery/GNS.sol-416-     */
+./contracts/contracts/discovery/GNS.sol-417-    function burnSignal(
+./contracts/contracts/discovery/GNS.sol-418-        uint256 _subgraphID,
+./contracts/contracts/discovery/GNS.sol-419-        uint256 _nSignal,
+./contracts/contracts/discovery/GNS.sol-420-        uint256 _tokensOutMin
+./contracts/contracts/discovery/GNS.sol:421:    ) external override notPartialPaused {
+--
+./contracts/contracts/discovery/GNS.sol-450-     */
+./contracts/contracts/discovery/GNS.sol-451-    function transferSignal(
+./contracts/contracts/discovery/GNS.sol-452-        uint256 _subgraphID,
+./contracts/contracts/discovery/GNS.sol-453-        address _recipient,
+./contracts/contracts/discovery/GNS.sol-454-        uint256 _amount
+./contracts/contracts/discovery/GNS.sol:455:    ) external override notPartialPaused {
+--
+./contracts/contracts/discovery/GNS.sol-574-     * @return vSignalOut Amount of version signal minted
+./contracts/contracts/discovery/GNS.sol-575-     */
+./contracts/contracts/discovery/GNS.sol-576-    function tokensToNSignal(
+./contracts/contracts/discovery/GNS.sol-577-        uint256 _subgraphID,
+./contracts/contracts/discovery/GNS.sol-578-        uint256 _tokensIn
+--
+./contracts/contracts/discovery/L1GNS.sol-69-        uint256 _subgraphID,
+./contracts/contracts/discovery/L1GNS.sol-70-        address _l2Owner,
+./contracts/contracts/discovery/L1GNS.sol-71-        uint256 _maxGas,
+./contracts/contracts/discovery/L1GNS.sol-72-        uint256 _gasPriceBid,
+./contracts/contracts/discovery/L1GNS.sol-73-        uint256 _maxSubmissionCost
+./contracts/contracts/discovery/L1GNS.sol:74:    ) external payable notPartialPaused {
+--
+./contracts/contracts/discovery/L1GNS.sol-130-        uint256 _subgraphID,
+./contracts/contracts/discovery/L1GNS.sol-131-        address _beneficiary,
+./contracts/contracts/discovery/L1GNS.sol-132-        uint256 _maxGas,
+./contracts/contracts/discovery/L1GNS.sol-133-        uint256 _gasPriceBid,
+./contracts/contracts/discovery/L1GNS.sol-134-        uint256 _maxSubmissionCost
+./contracts/contracts/discovery/L1GNS.sol:135:    ) external payable notPartialPaused {
+--
+./contracts/contracts/discovery/SubgraphNFTDescriptor.sol-15-    function tokenURI(
+./contracts/contracts/discovery/SubgraphNFTDescriptor.sol-16-        address /* _minter */,
+./contracts/contracts/discovery/SubgraphNFTDescriptor.sol-17-        uint256 /* _tokenId */,
+./contracts/contracts/discovery/SubgraphNFTDescriptor.sol-18-        string calldata _baseURI,
+./contracts/contracts/discovery/SubgraphNFTDescriptor.sol-19-        bytes32 _subgraphMetadata
+--
+./contracts/contracts/disputes/DisputeManager.sol-221-        address _arbitrator,
+./contracts/contracts/disputes/DisputeManager.sol-222-        uint256 _minimumDeposit,
+./contracts/contracts/disputes/DisputeManager.sol-223-        uint32 _fishermanRewardPercentage,
+./contracts/contracts/disputes/DisputeManager.sol-224-        uint32 _qrySlashingPercentage,
+./contracts/contracts/disputes/DisputeManager.sol-225-        uint32 _idxSlashingPercentage
+./contracts/contracts/disputes/DisputeManager.sol:226:    ) external onlyImpl {
+--
+./contracts/contracts/disputes/DisputeManager.sol-356-     * @dev Everything must match except for the responseID.
+./contracts/contracts/disputes/DisputeManager.sol-357-     */
+./contracts/contracts/disputes/DisputeManager.sol-358-    function areConflictingAttestations(
+./contracts/contracts/disputes/DisputeManager.sol-359-        Attestation memory _attestation1,
+./contracts/contracts/disputes/DisputeManager.sol-360-        Attestation memory _attestation2
+--
+./contracts/contracts/disputes/DisputeManager.sol-403-     * @inheritdoc IDisputeManager
+./contracts/contracts/disputes/DisputeManager.sol-404-     */
+./contracts/contracts/disputes/DisputeManager.sol-405-    function createQueryDisputeConflict(
+./contracts/contracts/disputes/DisputeManager.sol-406-        bytes calldata _attestationData1,
+./contracts/contracts/disputes/DisputeManager.sol-407-        bytes calldata _attestationData2
+./contracts/contracts/disputes/DisputeManager.sol:408:    ) external override returns (bytes32, bytes32) {
+--
+./contracts/contracts/gateway/L1GraphTokenGateway.sol-283-     */
+./contracts/contracts/gateway/L1GraphTokenGateway.sol-284-    function setL2MintAllowanceParametersManual(
+./contracts/contracts/gateway/L1GraphTokenGateway.sol-285-        uint256 _accumulatedL2MintAllowanceSnapshot,
+./contracts/contracts/gateway/L1GraphTokenGateway.sol-286-        uint256 _l2MintAllowancePerBlock,
+./contracts/contracts/gateway/L1GraphTokenGateway.sol-287-        uint256 _lastL2MintAllowanceUpdateBlock
+./contracts/contracts/gateway/L1GraphTokenGateway.sol:288:    ) external onlyGovernor {
+--
+./contracts/contracts/gateway/L1GraphTokenGateway.sol-312-        address _to,
+./contracts/contracts/gateway/L1GraphTokenGateway.sol-313-        uint256 _amount,
+./contracts/contracts/gateway/L1GraphTokenGateway.sol-314-        uint256 _maxGas,
+./contracts/contracts/gateway/L1GraphTokenGateway.sol-315-        uint256 _gasPriceBid,
+./contracts/contracts/gateway/L1GraphTokenGateway.sol-316-        bytes calldata _data
+./contracts/contracts/gateway/L1GraphTokenGateway.sol:317:    ) external payable override notPaused returns (bytes memory) {
+--
+./contracts/contracts/gateway/L1GraphTokenGateway.sol-355-        address _l1Token,
+./contracts/contracts/gateway/L1GraphTokenGateway.sol-356-        address _from,
+./contracts/contracts/gateway/L1GraphTokenGateway.sol-357-        address _to,
+./contracts/contracts/gateway/L1GraphTokenGateway.sol-358-        uint256 _amount,
+./contracts/contracts/gateway/L1GraphTokenGateway.sol-359-        bytes calldata // _data, contains exitNum, unused by this contract
+./contracts/contracts/gateway/L1GraphTokenGateway.sol:360:    ) external payable override notPaused onlyL2Counterpart {
+--
+./contracts/contracts/gateway/L1GraphTokenGateway.sol-408-        address _l1Token,
+./contracts/contracts/gateway/L1GraphTokenGateway.sol-409-        address _from,
+./contracts/contracts/gateway/L1GraphTokenGateway.sol-410-        address _to,
+./contracts/contracts/gateway/L1GraphTokenGateway.sol-411-        uint256 _amount,
+./contracts/contracts/gateway/L1GraphTokenGateway.sol-412-        bytes memory _data
+--
+./contracts/contracts/l2/curation/L2Curation.sol-107-    function initialize(
+./contracts/contracts/l2/curation/L2Curation.sol-108-        address _controller,
+./contracts/contracts/l2/curation/L2Curation.sol-109-        address _curationTokenMaster,
+./contracts/contracts/l2/curation/L2Curation.sol-110-        uint32 _curationTaxPercentage,
+./contracts/contracts/l2/curation/L2Curation.sol-111-        uint256 _minimumCurationDeposit
+./contracts/contracts/l2/curation/L2Curation.sol:112:    ) external onlyImpl initializer {
+--
+./contracts/contracts/l2/curation/L2Curation.sol-194-     */
+./contracts/contracts/l2/curation/L2Curation.sol-195-    function mint(
+./contracts/contracts/l2/curation/L2Curation.sol-196-        bytes32 _subgraphDeploymentID,
+./contracts/contracts/l2/curation/L2Curation.sol-197-        uint256 _tokensIn,
+./contracts/contracts/l2/curation/L2Curation.sol-198-        uint256 _signalOutMin
+./contracts/contracts/l2/curation/L2Curation.sol:199:    ) external override notPartialPaused returns (uint256, uint256) {
+--
+./contracts/contracts/l2/curation/L2Curation.sol-247-     * @inheritdoc IL2Curation
+./contracts/contracts/l2/curation/L2Curation.sol-248-     */
+./contracts/contracts/l2/curation/L2Curation.sol-249-    function mintTaxFree(
+./contracts/contracts/l2/curation/L2Curation.sol-250-        bytes32 _subgraphDeploymentID,
+./contracts/contracts/l2/curation/L2Curation.sol-251-        uint256 _tokensIn
+./contracts/contracts/l2/curation/L2Curation.sol:252:    ) external override notPartialPaused onlyGNS returns (uint256) {
+--
+./contracts/contracts/l2/curation/L2Curation.sol-301-     */
+./contracts/contracts/l2/curation/L2Curation.sol-302-    function burn(
+./contracts/contracts/l2/curation/L2Curation.sol-303-        bytes32 _subgraphDeploymentID,
+./contracts/contracts/l2/curation/L2Curation.sol-304-        uint256 _signalIn,
+./contracts/contracts/l2/curation/L2Curation.sol-305-        uint256 _tokensOutMin
+./contracts/contracts/l2/curation/L2Curation.sol:306:    ) external override notPartialPaused returns (uint256) {
+--
+./contracts/contracts/l2/curation/L2Curation.sol-386-     * @return Amount of GRT that would be subtracted as curation tax
+./contracts/contracts/l2/curation/L2Curation.sol-387-     */
+./contracts/contracts/l2/curation/L2Curation.sol-388-    function tokensToSignal(
+./contracts/contracts/l2/curation/L2Curation.sol-389-        bytes32 _subgraphDeploymentID,
+./contracts/contracts/l2/curation/L2Curation.sol-390-        uint256 _tokensIn
+--
+./contracts/contracts/l2/curation/L2Curation.sol-401-     * @inheritdoc IL2Curation
+./contracts/contracts/l2/curation/L2Curation.sol-402-     */
+./contracts/contracts/l2/curation/L2Curation.sol-403-    function tokensToSignalNoTax(
+./contracts/contracts/l2/curation/L2Curation.sol-404-        bytes32 _subgraphDeploymentID,
+./contracts/contracts/l2/curation/L2Curation.sol-405-        uint256 _tokensIn
+--
+./contracts/contracts/l2/curation/L2Curation.sol-411-     * @inheritdoc IL2Curation
+./contracts/contracts/l2/curation/L2Curation.sol-412-     */
+./contracts/contracts/l2/curation/L2Curation.sol-413-    function tokensToSignalToTokensNoTax(
+./contracts/contracts/l2/curation/L2Curation.sol-414-        bytes32 _subgraphDeploymentID,
+./contracts/contracts/l2/curation/L2Curation.sol-415-        uint256 _tokensIn
+--
+./contracts/contracts/l2/discovery/L2GNS.sol-103-     */
+./contracts/contracts/l2/discovery/L2GNS.sol-104-    function onTokenTransfer(
+./contracts/contracts/l2/discovery/L2GNS.sol-105-        address _from,
+./contracts/contracts/l2/discovery/L2GNS.sol-106-        uint256 _amount,
+./contracts/contracts/l2/discovery/L2GNS.sol-107-        bytes calldata _data
+./contracts/contracts/l2/discovery/L2GNS.sol:108:    ) external override notPartialPaused onlyL2Gateway {
+--
+./contracts/contracts/l2/discovery/L2GNS.sol-124-    function finishSubgraphTransferFromL1(
+./contracts/contracts/l2/discovery/L2GNS.sol-125-        uint256 _l2SubgraphID,
+./contracts/contracts/l2/discovery/L2GNS.sol-126-        bytes32 _subgraphDeploymentID,
+./contracts/contracts/l2/discovery/L2GNS.sol-127-        bytes32 _subgraphMetadata,
+./contracts/contracts/l2/discovery/L2GNS.sol-128-        bytes32 _versionMetadata
+./contracts/contracts/l2/discovery/L2GNS.sol:129:    ) external override notPartialPaused onlySubgraphAuth(_l2SubgraphID) {
+--
+./contracts/contracts/l2/discovery/L2GNS.sol-182-     */
+./contracts/contracts/l2/discovery/L2GNS.sol-183-    function publishNewVersion(
+./contracts/contracts/l2/discovery/L2GNS.sol-184-        uint256 _subgraphID,
+./contracts/contracts/l2/discovery/L2GNS.sol-185-        bytes32 _subgraphDeploymentID,
+./contracts/contracts/l2/discovery/L2GNS.sol-186-        bytes32 _versionMetadata
+./contracts/contracts/l2/discovery/L2GNS.sol:187:    ) external override notPaused onlySubgraphAuth(_subgraphID) {
+--
+./contracts/contracts/l2/gateway/L2GraphTokenGateway.sol-162-    function outboundTransfer(
+./contracts/contracts/l2/gateway/L2GraphTokenGateway.sol-163-        address _l1Token,
+./contracts/contracts/l2/gateway/L2GraphTokenGateway.sol-164-        address _to,
+./contracts/contracts/l2/gateway/L2GraphTokenGateway.sol-165-        uint256 _amount,
+./contracts/contracts/l2/gateway/L2GraphTokenGateway.sol-166-        bytes calldata _data
+./contracts/contracts/l2/gateway/L2GraphTokenGateway.sol:167:    ) external returns (bytes memory) {
+--
+./contracts/contracts/l2/gateway/L2GraphTokenGateway.sol-183-        address _l1Token,
+./contracts/contracts/l2/gateway/L2GraphTokenGateway.sol-184-        address _from,
+./contracts/contracts/l2/gateway/L2GraphTokenGateway.sol-185-        address _to,
+./contracts/contracts/l2/gateway/L2GraphTokenGateway.sol-186-        uint256 _amount,
+./contracts/contracts/l2/gateway/L2GraphTokenGateway.sol-187-        bytes calldata _data
+./contracts/contracts/l2/gateway/L2GraphTokenGateway.sol:188:    ) external payable override nonReentrant notPaused onlyL1Counterpart {
+--
+./contracts/contracts/l2/gateway/L2GraphTokenGateway.sol-213-        address _to,
+./contracts/contracts/l2/gateway/L2GraphTokenGateway.sol-214-        uint256 _amount,
+./contracts/contracts/l2/gateway/L2GraphTokenGateway.sol-215-        uint256, // unused on L2
+./contracts/contracts/l2/gateway/L2GraphTokenGateway.sol-216-        uint256, // unused on L2
+./contracts/contracts/l2/gateway/L2GraphTokenGateway.sol-217-        bytes calldata _data
+./contracts/contracts/l2/gateway/L2GraphTokenGateway.sol:218:    ) public payable override nonReentrant notPaused returns (bytes memory) {
+--
+./contracts/contracts/l2/gateway/L2GraphTokenGateway.sol-268-        address _token,
+./contracts/contracts/l2/gateway/L2GraphTokenGateway.sol-269-        address _from,
+./contracts/contracts/l2/gateway/L2GraphTokenGateway.sol-270-        address _to,
+./contracts/contracts/l2/gateway/L2GraphTokenGateway.sol-271-        uint256 _amount,
+./contracts/contracts/l2/gateway/L2GraphTokenGateway.sol-272-        bytes memory _data
+--
+./contracts/contracts/l2/staking/L2Staking.sol-69-     */
+./contracts/contracts/l2/staking/L2Staking.sol-70-    function onTokenTransfer(
+./contracts/contracts/l2/staking/L2Staking.sol-71-        address _from,
+./contracts/contracts/l2/staking/L2Staking.sol-72-        uint256 _amount,
+./contracts/contracts/l2/staking/L2Staking.sol-73-        bytes calldata _data
+./contracts/contracts/l2/staking/L2Staking.sol:74:    ) external override notPartialPaused onlyL2Gateway {
+--
+./contracts/contracts/l2/token/GraphTokenUpgradeable.sol-93-        uint256 _value,
+./contracts/contracts/l2/token/GraphTokenUpgradeable.sol-94-        uint256 _deadline,
+./contracts/contracts/l2/token/GraphTokenUpgradeable.sol-95-        uint8 _v,
+./contracts/contracts/l2/token/GraphTokenUpgradeable.sol-96-        bytes32 _r,
+./contracts/contracts/l2/token/GraphTokenUpgradeable.sol-97-        bytes32 _s
+./contracts/contracts/l2/token/GraphTokenUpgradeable.sol:98:    ) external {
+--
+./contracts/contracts/rewards/RewardsManager.sol-413-     * Pre-existing stored rewards are always shown as distributable (preserved for when conditions clear).
+./contracts/contracts/rewards/RewardsManager.sol-414-     * Does not check indexer eligibility - that can change and doesn't affect reward accrual.
+./contracts/contracts/rewards/RewardsManager.sol-415-     */
+./contracts/contracts/rewards/RewardsManager.sol-416-    function getAccRewardsPerAllocatedToken(
+./contracts/contracts/rewards/RewardsManager.sol-417-        bytes32 _subgraphDeploymentID
+--
+./contracts/contracts/rewards/RewardsManager.sol-578-     * When claimable (not denied, above minimum signal, has allocations):
+./contracts/contracts/rewards/RewardsManager.sol-579-     * - Rewards are added to `accRewardsForSubgraph` for later distribution via `onSubgraphAllocationUpdate`
+./contracts/contracts/rewards/RewardsManager.sol-580-     */
+./contracts/contracts/rewards/RewardsManager.sol-581-    function onSubgraphSignalUpdate(
+./contracts/contracts/rewards/RewardsManager.sol-582-        bytes32 _subgraphDeploymentID
+./contracts/contracts/rewards/RewardsManager.sol:583:    ) external override returns (uint256 accRewardsForSubgraph) {
+--
+./contracts/contracts/rewards/RewardsManager.sol-615-     *
+./contracts/contracts/rewards/RewardsManager.sol-616-     * @return accRewardsPerAllocatedToken Current `accRewardsPerAllocatedToken`
+./contracts/contracts/rewards/RewardsManager.sol-617-     */
+./contracts/contracts/rewards/RewardsManager.sol-618-    function onSubgraphAllocationUpdate(
+./contracts/contracts/rewards/RewardsManager.sol-619-        bytes32 _subgraphDeploymentID
+./contracts/contracts/rewards/RewardsManager.sol:620:    ) public override returns (uint256 accRewardsPerAllocatedToken) {
+--
+./contracts/contracts/rewards/RewardsManager.sol-675-     * @return Rewards amount
+./contracts/contracts/rewards/RewardsManager.sol-676-     */
+./contracts/contracts/rewards/RewardsManager.sol-677-    function calcRewards(
+./contracts/contracts/rewards/RewardsManager.sol-678-        uint256 _tokens,
+./contracts/contracts/rewards/RewardsManager.sol-679-        uint256 _accRewardsPerAllocatedToken
+--
+./contracts/contracts/rewards/SubgraphAvailabilityManager.sol-173-     */
+./contracts/contracts/rewards/SubgraphAvailabilityManager.sol-174-    function voteMany(
+./contracts/contracts/rewards/SubgraphAvailabilityManager.sol-175-        bytes32[] calldata _subgraphDeploymentID,
+./contracts/contracts/rewards/SubgraphAvailabilityManager.sol-176-        bool[] calldata _deny,
+./contracts/contracts/rewards/SubgraphAvailabilityManager.sol-177-        uint256 _oracleIndex
+./contracts/contracts/rewards/SubgraphAvailabilityManager.sol:178:    ) external onlyOracle(_oracleIndex) {
+--
+./contracts/contracts/staking/L1Staking.sol-42-    /**
+./contracts/contracts/staking/L1Staking.sol-43-     * @inheritdoc IL1StakingBase
+./contracts/contracts/staking/L1Staking.sol-44-     */
+./contracts/contracts/staking/L1Staking.sol-45-    function setL1GraphTokenLockTransferTool(
+./contracts/contracts/staking/L1Staking.sol-46-        IL1GraphTokenLockTransferTool _l1GraphTokenLockTransferTool
+./contracts/contracts/staking/L1Staking.sol:47:    ) external override onlyGovernor {
+--
+./contracts/contracts/staking/L1Staking.sol-56-        address _l2Beneficiary,
+./contracts/contracts/staking/L1Staking.sol-57-        uint256 _amount,
+./contracts/contracts/staking/L1Staking.sol-58-        uint256 _maxGas,
+./contracts/contracts/staking/L1Staking.sol-59-        uint256 _gasPriceBid,
+./contracts/contracts/staking/L1Staking.sol-60-        uint256 _maxSubmissionCost
+./contracts/contracts/staking/L1Staking.sol:61:    ) external payable override notPartialPaused {
+--
+./contracts/contracts/staking/L1Staking.sol-69-    function transferLockedStakeToL2(
+./contracts/contracts/staking/L1Staking.sol-70-        uint256 _amount,
+./contracts/contracts/staking/L1Staking.sol-71-        uint256 _maxGas,
+./contracts/contracts/staking/L1Staking.sol-72-        uint256 _gasPriceBid,
+./contracts/contracts/staking/L1Staking.sol-73-        uint256 _maxSubmissionCost
+./contracts/contracts/staking/L1Staking.sol:74:    ) external override notPartialPaused {
+--
+./contracts/contracts/staking/L1Staking.sol-88-        address _indexer,
+./contracts/contracts/staking/L1Staking.sol-89-        address _l2Beneficiary,
+./contracts/contracts/staking/L1Staking.sol-90-        uint256 _maxGas,
+./contracts/contracts/staking/L1Staking.sol-91-        uint256 _gasPriceBid,
+./contracts/contracts/staking/L1Staking.sol-92-        uint256 _maxSubmissionCost
+./contracts/contracts/staking/L1Staking.sol:93:    ) external payable override notPartialPaused {
+--
+./contracts/contracts/staking/L1Staking.sol-109-    function transferLockedDelegationToL2(
+./contracts/contracts/staking/L1Staking.sol-110-        address _indexer,
+./contracts/contracts/staking/L1Staking.sol-111-        uint256 _maxGas,
+./contracts/contracts/staking/L1Staking.sol-112-        uint256 _gasPriceBid,
+./contracts/contracts/staking/L1Staking.sol-113-        uint256 _maxSubmissionCost
+./contracts/contracts/staking/L1Staking.sol:114:    ) external override notPartialPaused {
+--
+./contracts/contracts/staking/libs/Exponential.sol-33-        uint256 stake,
+./contracts/contracts/staking/libs/Exponential.sol-34-        uint32 alphaNumerator,
+./contracts/contracts/staking/libs/Exponential.sol-35-        uint32 alphaDenominator,
+./contracts/contracts/staking/libs/Exponential.sol-36-        uint32 lambdaNumerator,
+./contracts/contracts/staking/libs/Exponential.sol-37-        uint32 lambdaDenominator
+--
+./contracts/contracts/staking/Staking.sol-97-        uint32 _maxAllocationEpochs,
+./contracts/contracts/staking/Staking.sol-98-        uint32 _delegationUnbondingPeriod,
+./contracts/contracts/staking/Staking.sol-99-        uint32 _delegationRatio,
+./contracts/contracts/staking/Staking.sol-100-        RebatesParameters calldata _rebatesParameters,
+./contracts/contracts/staking/Staking.sol-101-        address _extensionImpl
+./contracts/contracts/staking/Staking.sol:102:    ) external override onlyImpl {
+--
+./contracts/contracts/staking/Staking.sol-192-    function setRebateParameters(
+./contracts/contracts/staking/Staking.sol-193-        uint32 _alphaNumerator,
+./contracts/contracts/staking/Staking.sol-194-        uint32 _alphaDenominator,
+./contracts/contracts/staking/Staking.sol-195-        uint32 _lambdaNumerator,
+./contracts/contracts/staking/Staking.sol-196-        uint32 _lambdaDenominator
+./contracts/contracts/staking/Staking.sol:197:    ) external override onlyGovernor {
+--
+./contracts/contracts/staking/Staking.sol-269-        bytes32 _subgraphDeploymentID,
+./contracts/contracts/staking/Staking.sol-270-        uint256 _tokens,
+./contracts/contracts/staking/Staking.sol-271-        address _allocationID,
+./contracts/contracts/staking/Staking.sol-272-        bytes32 _metadata,
+./contracts/contracts/staking/Staking.sol-273-        bytes calldata _proof
+./contracts/contracts/staking/Staking.sol:274:    ) external override notPaused {
+--
+./contracts/contracts/staking/Staking.sol-283-        bytes32 _subgraphDeploymentID,
+./contracts/contracts/staking/Staking.sol-284-        uint256 _tokens,
+./contracts/contracts/staking/Staking.sol-285-        address _allocationID,
+./contracts/contracts/staking/Staking.sol-286-        bytes32 _metadata,
+./contracts/contracts/staking/Staking.sol-287-        bytes calldata _proof
+./contracts/contracts/staking/Staking.sol:288:    ) external override notPaused {
+--
+./contracts/contracts/staking/Staking.sol-429-    /**
+./contracts/contracts/staking/Staking.sol-430-     * @inheritdoc IStakingBase
+./contracts/contracts/staking/Staking.sol-431-     */
+./contracts/contracts/staking/Staking.sol-432-    function getAllocationData(
+./contracts/contracts/staking/Staking.sol-433-        address _allocationID
+--
+./contracts/contracts/staking/Staking.sol-491-     */
+./contracts/contracts/staking/Staking.sol-492-    function setDelegationParameters(
+./contracts/contracts/staking/Staking.sol-493-        uint32 _indexingRewardCut,
+./contracts/contracts/staking/Staking.sol-494-        uint32 _queryFeeCut,
+./contracts/contracts/staking/Staking.sol-495-        uint32 // _cooldownBlocks, deprecated
+./contracts/contracts/staking/Staking.sol:496:    ) public override {
+--
+./contracts/contracts/staking/StakingExtension.sol-56-        uint32 _delegationUnbondingPeriod,
+./contracts/contracts/staking/StakingExtension.sol-57-        // solhint-disable-next-line no-unused-vars
+./contracts/contracts/staking/StakingExtension.sol-58-        uint32 _cooldownBlocks, // deprecated
+./contracts/contracts/staking/StakingExtension.sol-59-        uint32 _delegationRatio,
+./contracts/contracts/staking/StakingExtension.sol-60-        uint32 _delegationTaxPercentage
+./contracts/contracts/staking/StakingExtension.sol:61:    ) external onlyImpl {
+--
+./contracts/contracts/staking/StakingExtension.sol-127-    function slash(
+./contracts/contracts/staking/StakingExtension.sol-128-        address _indexer,
+./contracts/contracts/staking/StakingExtension.sol-129-        uint256 _tokens,
+./contracts/contracts/staking/StakingExtension.sol-130-        uint256 _reward,
+./contracts/contracts/staking/StakingExtension.sol-131-        address _beneficiary
+./contracts/contracts/staking/StakingExtension.sol:132:    ) external override onlySlasher notPartialPaused {
+--
+./contracts/contracts/tests/arbitrum/BridgeMock.sol-34-     */
+./contracts/contracts/tests/arbitrum/BridgeMock.sol-35-    function deliverMessageToInbox(
+./contracts/contracts/tests/arbitrum/BridgeMock.sol-36-        uint8 _kind,
+./contracts/contracts/tests/arbitrum/BridgeMock.sol-37-        address _sender,
+./contracts/contracts/tests/arbitrum/BridgeMock.sol-38-        bytes32 _messageDataHash
+./contracts/contracts/tests/arbitrum/BridgeMock.sol:39:    ) external payable override returns (uint256) {
+--
+./contracts/contracts/tests/arbitrum/BridgeMock.sol-48-     */
+./contracts/contracts/tests/arbitrum/BridgeMock.sol-49-    function executeCall(
+./contracts/contracts/tests/arbitrum/BridgeMock.sol-50-        address _destAddr,
+./contracts/contracts/tests/arbitrum/BridgeMock.sol-51-        uint256 _amount,
+./contracts/contracts/tests/arbitrum/BridgeMock.sol-52-        bytes calldata _data
+./contracts/contracts/tests/arbitrum/BridgeMock.sol:53:    ) external override returns (bool, bytes memory) {
+--
+./contracts/contracts/tests/arbitrum/InboxMock.sol-48-        uint256,
+./contracts/contracts/tests/arbitrum/InboxMock.sol-49-        uint256,
+./contracts/contracts/tests/arbitrum/InboxMock.sol-50-        address,
+./contracts/contracts/tests/arbitrum/InboxMock.sol-51-        uint256,
+./contracts/contracts/tests/arbitrum/InboxMock.sol-52-        bytes calldata
+--
+./contracts/contracts/tests/arbitrum/InboxMock.sol-62-        uint256,
+./contracts/contracts/tests/arbitrum/InboxMock.sol-63-        uint256,
+./contracts/contracts/tests/arbitrum/InboxMock.sol-64-        address,
+./contracts/contracts/tests/arbitrum/InboxMock.sol-65-        uint256,
+./contracts/contracts/tests/arbitrum/InboxMock.sol-66-        bytes calldata
+--
+./contracts/contracts/tests/arbitrum/InboxMock.sol-76-        uint256,
+./contracts/contracts/tests/arbitrum/InboxMock.sol-77-        uint256,
+./contracts/contracts/tests/arbitrum/InboxMock.sol-78-        uint256,
+./contracts/contracts/tests/arbitrum/InboxMock.sol-79-        address,
+./contracts/contracts/tests/arbitrum/InboxMock.sol-80-        bytes calldata
+./contracts/contracts/tests/arbitrum/InboxMock.sol:81:    ) external payable override returns (uint256) {
+--
+./contracts/contracts/tests/arbitrum/InboxMock.sol-89-    function sendL1FundedContractTransaction(
+./contracts/contracts/tests/arbitrum/InboxMock.sol-90-        uint256,
+./contracts/contracts/tests/arbitrum/InboxMock.sol-91-        uint256,
+./contracts/contracts/tests/arbitrum/InboxMock.sol-92-        address,
+./contracts/contracts/tests/arbitrum/InboxMock.sol-93-        bytes calldata
+./contracts/contracts/tests/arbitrum/InboxMock.sol:94:    ) external payable override returns (uint256) {
+--
+./contracts/contracts/tests/arbitrum/InboxMock.sol-105-        address _submissionRefundAddress,
+./contracts/contracts/tests/arbitrum/InboxMock.sol-106-        address _valueRefundAddress,
+./contracts/contracts/tests/arbitrum/InboxMock.sol-107-        uint256 _maxGas,
+./contracts/contracts/tests/arbitrum/InboxMock.sol-108-        uint256 _gasPriceBid,
+./contracts/contracts/tests/arbitrum/InboxMock.sol-109-        bytes calldata _data
+./contracts/contracts/tests/arbitrum/InboxMock.sol:110:    ) external payable override returns (uint256) {
+--
+./contracts/contracts/tests/arbitrum/OutboxMock.sol-106-        uint256 _l2Block,
+./contracts/contracts/tests/arbitrum/OutboxMock.sol-107-        uint256 _l1Block,
+./contracts/contracts/tests/arbitrum/OutboxMock.sol-108-        uint256 _l2Timestamp,
+./contracts/contracts/tests/arbitrum/OutboxMock.sol-109-        uint256 _amount,
+./contracts/contracts/tests/arbitrum/OutboxMock.sol-110-        bytes calldata _calldataForL1
+./contracts/contracts/tests/arbitrum/OutboxMock.sol:111:    ) external virtual {
+--
+./contracts/contracts/tests/MockIssuanceAllocator.sol-51-    function setTargetAllocation(
+./contracts/contracts/tests/MockIssuanceAllocator.sol-52-        address target,
+./contracts/contracts/tests/MockIssuanceAllocator.sol-53-        uint256 allocatorIssuance,
+./contracts/contracts/tests/MockIssuanceAllocator.sol-54-        uint256 selfIssuance,
+./contracts/contracts/tests/MockIssuanceAllocator.sol-55-        bool callBefore
+./contracts/contracts/tests/MockIssuanceAllocator.sol:56:    ) external {
+--
+./contracts/contracts/tests/MockSubgraphService.sol-45-        address indexer,
+./contracts/contracts/tests/MockSubgraphService.sol-46-        bytes32 subgraphDeploymentId,
+./contracts/contracts/tests/MockSubgraphService.sol-47-        uint256 tokens,
+./contracts/contracts/tests/MockSubgraphService.sol-48-        uint256 accRewardsPerAllocatedToken,
+./contracts/contracts/tests/MockSubgraphService.sol-49-        uint256 accRewardsPending
+./contracts/contracts/tests/MockSubgraphService.sol:50:    ) external {
+--
+./contracts/contracts/tests/MockSubgraphService.sol-112-     */
+./contracts/contracts/tests/MockSubgraphService.sol-113-    function callReclaimRewards(
+./contracts/contracts/tests/MockSubgraphService.sol-114-        address rewardsManager,
+./contracts/contracts/tests/MockSubgraphService.sol-115-        bytes32 reason,
+./contracts/contracts/tests/MockSubgraphService.sol-116-        address allocationId
+./contracts/contracts/tests/MockSubgraphService.sol:117:    ) external returns (uint256) {
+--
+./contracts/contracts/token/GraphToken.sol-120-        uint256 _value,
+./contracts/contracts/token/GraphToken.sol-121-        uint256 _deadline,
+./contracts/contracts/token/GraphToken.sol-122-        uint8 _v,
+./contracts/contracts/token/GraphToken.sol-123-        bytes32 _r,
+./contracts/contracts/token/GraphToken.sol-124-        bytes32 _s
+./contracts/contracts/token/GraphToken.sol:125:    ) external {
+--
+./contracts/contracts/upgrades/GraphProxyAdmin.sol-101-     */
+./contracts/contracts/upgrades/GraphProxyAdmin.sol-102-    function acceptProxyAndCall(
+./contracts/contracts/upgrades/GraphProxyAdmin.sol-103-        GraphUpgradeable _implementation,
+./contracts/contracts/upgrades/GraphProxyAdmin.sol-104-        IGraphProxy _proxy,
+./contracts/contracts/upgrades/GraphProxyAdmin.sol-105-        bytes calldata _data
+./contracts/contracts/upgrades/GraphProxyAdmin.sol:106:    ) external onlyGovernor {
+--
+./horizon/contracts/data-service/libraries/StakeClaims.sol-107-        address _dataService,
+./horizon/contracts/data-service/libraries/StakeClaims.sol-108-        uint32 _delegationRatio,
+./horizon/contracts/data-service/libraries/StakeClaims.sol-109-        address _serviceProvider,
+./horizon/contracts/data-service/libraries/StakeClaims.sol-110-        uint256 _tokens,
+./horizon/contracts/data-service/libraries/StakeClaims.sol-111-        uint256 _unlockTimestamp
+./horizon/contracts/data-service/libraries/StakeClaims.sol:112:    ) external {
+--
+./horizon/contracts/data-service/libraries/StakeClaims.sol-142-    function processStakeClaim(
+./horizon/contracts/data-service/libraries/StakeClaims.sol-143-        mapping(address serviceProvider => uint256 tokens) storage feesProvisionTracker,
+./horizon/contracts/data-service/libraries/StakeClaims.sol-144-        mapping(bytes32 claimId => StakeClaim claim) storage claims,
+./horizon/contracts/data-service/libraries/StakeClaims.sol-145-        bytes32 _claimId,
+./horizon/contracts/data-service/libraries/StakeClaims.sol-146-        bytes memory _acc
+./horizon/contracts/data-service/libraries/StakeClaims.sol:147:    ) external returns (bool, bytes memory) {
+--
+./horizon/contracts/data-service/libraries/StakeClaims.sol-183-     * @return The next stake claim ID
+./horizon/contracts/data-service/libraries/StakeClaims.sol-184-     */
+./horizon/contracts/data-service/libraries/StakeClaims.sol-185-    function getNextStakeClaim(
+./horizon/contracts/data-service/libraries/StakeClaims.sol-186-        mapping(bytes32 claimId => StakeClaim claim) storage claims,
+./horizon/contracts/data-service/libraries/StakeClaims.sol-187-        bytes32 claimId
+--
+./horizon/contracts/data-service/libraries/StakeClaims.sol-198-     */
+./horizon/contracts/data-service/libraries/StakeClaims.sol-199-    function buildStakeClaimId(
+./horizon/contracts/data-service/libraries/StakeClaims.sol-200-        address dataService,
+./horizon/contracts/data-service/libraries/StakeClaims.sol-201-        address serviceProvider,
+./horizon/contracts/data-service/libraries/StakeClaims.sol-202-        uint256 nonce
+--
+--
+./horizon/contracts/payments/collectors/GraphTallyCollector.sol-80-    /// @inheritdoc IGraphTallyCollector
+./horizon/contracts/payments/collectors/GraphTallyCollector.sol-81-    function collect(
+./horizon/contracts/payments/collectors/GraphTallyCollector.sol-82-        IGraphPayments.PaymentTypes paymentType,
+./horizon/contracts/payments/collectors/GraphTallyCollector.sol-83-        bytes calldata data,
+./horizon/contracts/payments/collectors/GraphTallyCollector.sol-84-        uint256 tokensToCollect
+./horizon/contracts/payments/collectors/GraphTallyCollector.sol:85:    ) external override returns (uint256) {
+--
+./horizon/contracts/payments/collectors/RecurringCollector.sol-207-    /// @inheritdoc IPaymentsCollector
+./horizon/contracts/payments/collectors/RecurringCollector.sol-208-    /// @dev Caller must be the data service the RCA was issued to.
+./horizon/contracts/payments/collectors/RecurringCollector.sol-209-    function collect(
+./horizon/contracts/payments/collectors/RecurringCollector.sol-210-        IGraphPayments.PaymentTypes paymentType,
+./horizon/contracts/payments/collectors/RecurringCollector.sol-211-        bytes calldata data
+./horizon/contracts/payments/collectors/RecurringCollector.sol:212:    ) external whenNotPaused returns (uint256) {
+--
+./horizon/contracts/payments/collectors/RecurringCollector.sol-219-
+./horizon/contracts/payments/collectors/RecurringCollector.sol-220-    /// @inheritdoc IRecurringCollector
+./horizon/contracts/payments/collectors/RecurringCollector.sol-221-    function accept(
+./horizon/contracts/payments/collectors/RecurringCollector.sol-222-        RecurringCollectionAgreement calldata rca,
+./horizon/contracts/payments/collectors/RecurringCollector.sol-223-        bytes calldata signature
+./horizon/contracts/payments/collectors/RecurringCollector.sol:224:    ) external whenNotPaused returns (bytes16 agreementId) {
+--
+./horizon/contracts/payments/collectors/RecurringCollector.sol-383-
+./horizon/contracts/payments/collectors/RecurringCollector.sol-384-    /// @inheritdoc IRecurringCollector
+./horizon/contracts/payments/collectors/RecurringCollector.sol-385-    function recoverRCASigner(
+./horizon/contracts/payments/collectors/RecurringCollector.sol-386-        RecurringCollectionAgreement calldata rca,
+./horizon/contracts/payments/collectors/RecurringCollector.sol-387-        bytes calldata signature
+--
+./horizon/contracts/payments/collectors/RecurringCollector.sol-391-
+./horizon/contracts/payments/collectors/RecurringCollector.sol-392-    /// @inheritdoc IRecurringCollector
+./horizon/contracts/payments/collectors/RecurringCollector.sol-393-    function recoverRCAUSigner(
+./horizon/contracts/payments/collectors/RecurringCollector.sol-394-        RecurringCollectionAgreementUpdate calldata rcau,
+./horizon/contracts/payments/collectors/RecurringCollector.sol-395-        bytes calldata signature
+--
+./horizon/contracts/payments/collectors/RecurringCollector.sol-413-    }
+./horizon/contracts/payments/collectors/RecurringCollector.sol-414-
+./horizon/contracts/payments/collectors/RecurringCollector.sol-415-    /// @inheritdoc IRecurringCollector
+./horizon/contracts/payments/collectors/RecurringCollector.sol-416-    function getCollectionInfo(
+./horizon/contracts/payments/collectors/RecurringCollector.sol-417-        bytes16 agreementId
+--
+./horizon/contracts/payments/collectors/RecurringCollector.sol-429-        address payer,
+./horizon/contracts/payments/collectors/RecurringCollector.sol-430-        address dataService,
+./horizon/contracts/payments/collectors/RecurringCollector.sol-431-        address serviceProvider,
+./horizon/contracts/payments/collectors/RecurringCollector.sol-432-        uint64 deadline,
+./horizon/contracts/payments/collectors/RecurringCollector.sol-433-        uint256 nonce
+--
+./horizon/contracts/payments/collectors/RecurringCollector.sol-440-    /// @inheritdoc IAgreementCollector
+./horizon/contracts/payments/collectors/RecurringCollector.sol-441-    function offer(
+./horizon/contracts/payments/collectors/RecurringCollector.sol-442-        uint8 offerType,
+./horizon/contracts/payments/collectors/RecurringCollector.sol-443-        bytes calldata data,
+./horizon/contracts/payments/collectors/RecurringCollector.sol-444-        uint16 /* options */
+./horizon/contracts/payments/collectors/RecurringCollector.sol:445:    ) external whenNotPaused returns (AgreementDetails memory details) {
+--
+./horizon/contracts/payments/collectors/RecurringCollector.sol-658-
+./horizon/contracts/payments/collectors/RecurringCollector.sol-659-    /// @inheritdoc IAgreementCollector
+./horizon/contracts/payments/collectors/RecurringCollector.sol-660-    function getAgreementOfferAt(
+./horizon/contracts/payments/collectors/RecurringCollector.sol-661-        bytes16 agreementId,
+./horizon/contracts/payments/collectors/RecurringCollector.sol-662-        uint256 index
+--
+./horizon/contracts/payments/GraphPayments.sol-55-        address receiver,
+./horizon/contracts/payments/GraphPayments.sol-56-        uint256 tokens,
+./horizon/contracts/payments/GraphPayments.sol-57-        address dataService,
+./horizon/contracts/payments/GraphPayments.sol-58-        uint256 dataServiceCut,
+./horizon/contracts/payments/GraphPayments.sol-59-        address receiverDestination
+./horizon/contracts/payments/GraphPayments.sol:60:    ) external {
+--
+./horizon/contracts/payments/PaymentsEscrow.sol-95-    function adjustThaw(
+./horizon/contracts/payments/PaymentsEscrow.sol-96-        address collector,
+./horizon/contracts/payments/PaymentsEscrow.sol-97-        address receiver,
+./horizon/contracts/payments/PaymentsEscrow.sol-98-        uint256 tokensToThaw,
+./horizon/contracts/payments/PaymentsEscrow.sol-99-        bool evenIfTimerReset
+./horizon/contracts/payments/PaymentsEscrow.sol:100:    ) external override notPaused returns (uint256 tokensThawing) {
+--
+./horizon/contracts/payments/PaymentsEscrow.sol-166-        address receiver,
+./horizon/contracts/payments/PaymentsEscrow.sol-167-        uint256 tokens,
+./horizon/contracts/payments/PaymentsEscrow.sol-168-        address dataService,
+./horizon/contracts/payments/PaymentsEscrow.sol-169-        uint256 dataServiceCut,
+./horizon/contracts/payments/PaymentsEscrow.sol-170-        address receiverDestination
+./horizon/contracts/payments/PaymentsEscrow.sol:171:    ) external override notPaused {
+--
+./horizon/contracts/staking/HorizonStaking.sol-96-    /// @inheritdoc IHorizonStakingMain
+./horizon/contracts/staking/HorizonStaking.sol-97-    function stakeToProvision(
+./horizon/contracts/staking/HorizonStaking.sol-98-        address serviceProvider,
+./horizon/contracts/staking/HorizonStaking.sol-99-        address verifier,
+./horizon/contracts/staking/HorizonStaking.sol-100-        uint256 tokens
+./horizon/contracts/staking/HorizonStaking.sol:101:    ) external override notPaused onlyAuthorizedOrVerifier(serviceProvider, verifier) {
+--
+./horizon/contracts/staking/HorizonStaking.sol-127-        address serviceProvider,
+./horizon/contracts/staking/HorizonStaking.sol-128-        address verifier,
+./horizon/contracts/staking/HorizonStaking.sol-129-        uint256 tokens,
+./horizon/contracts/staking/HorizonStaking.sol-130-        uint32 maxVerifierCut,
+./horizon/contracts/staking/HorizonStaking.sol-131-        uint64 thawingPeriod
+./horizon/contracts/staking/HorizonStaking.sol:132:    ) external override notPaused onlyAuthorized(serviceProvider, verifier) {
+--
+./horizon/contracts/staking/HorizonStaking.sol-136-    /// @inheritdoc IHorizonStakingMain
+./horizon/contracts/staking/HorizonStaking.sol-137-    function addToProvision(
+./horizon/contracts/staking/HorizonStaking.sol-138-        address serviceProvider,
+./horizon/contracts/staking/HorizonStaking.sol-139-        address verifier,
+./horizon/contracts/staking/HorizonStaking.sol-140-        uint256 tokens
+./horizon/contracts/staking/HorizonStaking.sol:141:    ) external override notPaused onlyAuthorized(serviceProvider, verifier) {
+--
+./horizon/contracts/staking/HorizonStaking.sol-145-    /// @inheritdoc IHorizonStakingMain
+./horizon/contracts/staking/HorizonStaking.sol-146-    function thaw(
+./horizon/contracts/staking/HorizonStaking.sol-147-        address serviceProvider,
+./horizon/contracts/staking/HorizonStaking.sol-148-        address verifier,
+./horizon/contracts/staking/HorizonStaking.sol-149-        uint256 tokens
+./horizon/contracts/staking/HorizonStaking.sol:150:    ) external override notPaused onlyAuthorized(serviceProvider, verifier) returns (bytes32) {
+--
+./horizon/contracts/staking/HorizonStaking.sol-154-    /// @inheritdoc IHorizonStakingMain
+./horizon/contracts/staking/HorizonStaking.sol-155-    function deprovision(
+./horizon/contracts/staking/HorizonStaking.sol-156-        address serviceProvider,
+./horizon/contracts/staking/HorizonStaking.sol-157-        address verifier,
+./horizon/contracts/staking/HorizonStaking.sol-158-        uint256 nThawRequests
+./horizon/contracts/staking/HorizonStaking.sol:159:    ) external override onlyAuthorized(serviceProvider, verifier) notPaused {
+--
+./horizon/contracts/staking/HorizonStaking.sol-181-    function setProvisionParameters(
+./horizon/contracts/staking/HorizonStaking.sol-182-        address serviceProvider,
+./horizon/contracts/staking/HorizonStaking.sol-183-        address verifier,
+./horizon/contracts/staking/HorizonStaking.sol-184-        uint32 newMaxVerifierCut,
+./horizon/contracts/staking/HorizonStaking.sol-185-        uint64 newThawingPeriod
+./horizon/contracts/staking/HorizonStaking.sol:186:    ) external override notPaused onlyAuthorized(serviceProvider, verifier) {
+--
+./horizon/contracts/staking/HorizonStaking.sol-237-    function delegate(
+./horizon/contracts/staking/HorizonStaking.sol-238-        address serviceProvider,
+./horizon/contracts/staking/HorizonStaking.sol-239-        address verifier,
+./horizon/contracts/staking/HorizonStaking.sol-240-        uint256 tokens,
+./horizon/contracts/staking/HorizonStaking.sol-241-        uint256 minSharesOut
+./horizon/contracts/staking/HorizonStaking.sol:242:    ) external override notPaused {
+--
+./horizon/contracts/staking/HorizonStaking.sol-248-    /// @inheritdoc IHorizonStakingMain
+./horizon/contracts/staking/HorizonStaking.sol-249-    function addToDelegationPool(
+./horizon/contracts/staking/HorizonStaking.sol-250-        address serviceProvider,
+./horizon/contracts/staking/HorizonStaking.sol-251-        address verifier,
+./horizon/contracts/staking/HorizonStaking.sol-252-        uint256 tokens
+./horizon/contracts/staking/HorizonStaking.sol:253:    ) external override notPaused {
+--
+./horizon/contracts/staking/HorizonStaking.sol-269-    /// @inheritdoc IHorizonStakingMain
+./horizon/contracts/staking/HorizonStaking.sol-270-    function undelegate(
+./horizon/contracts/staking/HorizonStaking.sol-271-        address serviceProvider,
+./horizon/contracts/staking/HorizonStaking.sol-272-        address verifier,
+./horizon/contracts/staking/HorizonStaking.sol-273-        uint256 shares
+./horizon/contracts/staking/HorizonStaking.sol:274:    ) external override notPaused returns (bytes32) {
+--
+./horizon/contracts/staking/HorizonStaking.sol-278-    /// @inheritdoc IHorizonStakingMain
+./horizon/contracts/staking/HorizonStaking.sol-279-    function withdrawDelegated(
+./horizon/contracts/staking/HorizonStaking.sol-280-        address serviceProvider,
+./horizon/contracts/staking/HorizonStaking.sol-281-        address verifier,
+./horizon/contracts/staking/HorizonStaking.sol-282-        uint256 nThawRequests
+./horizon/contracts/staking/HorizonStaking.sol:283:    ) external override notPaused {
+--
+./horizon/contracts/staking/HorizonStaking.sol-290-        address oldVerifier,
+./horizon/contracts/staking/HorizonStaking.sol-291-        address newServiceProvider,
+./horizon/contracts/staking/HorizonStaking.sol-292-        address newVerifier,
+./horizon/contracts/staking/HorizonStaking.sol-293-        uint256 minSharesForNewProvider,
+./horizon/contracts/staking/HorizonStaking.sol-294-        uint256 nThawRequests
+./horizon/contracts/staking/HorizonStaking.sol:295:    ) external override notPaused {
+--
+./horizon/contracts/staking/HorizonStaking.sol-309-    function setDelegationFeeCut(
+./horizon/contracts/staking/HorizonStaking.sol-310-        address serviceProvider,
+./horizon/contracts/staking/HorizonStaking.sol-311-        address verifier,
+./horizon/contracts/staking/HorizonStaking.sol-312-        IGraphPayments.PaymentTypes paymentType,
+./horizon/contracts/staking/HorizonStaking.sol-313-        uint256 feeCut
+./horizon/contracts/staking/HorizonStaking.sol:314:    ) external override notPaused onlyAuthorized(serviceProvider, verifier) {
+--
+./horizon/contracts/staking/HorizonStaking.sol-331-
+./horizon/contracts/staking/HorizonStaking.sol-332-    /// @inheritdoc IHorizonStakingMain
+./horizon/contracts/staking/HorizonStaking.sol-333-    function withdrawDelegated(
+./horizon/contracts/staking/HorizonStaking.sol-334-        address serviceProvider,
+./horizon/contracts/staking/HorizonStaking.sol-335-        address // deprecated - kept for backwards compatibility
+./horizon/contracts/staking/HorizonStaking.sol:336:    ) external override notPaused returns (uint256) {
+--
+./horizon/contracts/staking/HorizonStaking.sol-339-
+./horizon/contracts/staking/HorizonStaking.sol-340-    /// @inheritdoc IHorizonStakingMain
+./horizon/contracts/staking/HorizonStaking.sol-341-    function forceWithdrawDelegated(
+./horizon/contracts/staking/HorizonStaking.sol-342-        address serviceProvider,
+./horizon/contracts/staking/HorizonStaking.sol-343-        address delegator
+./horizon/contracts/staking/HorizonStaking.sol:344:    ) external override notPaused returns (uint256) {
+--
+./horizon/contracts/staking/HorizonStaking.sol-353-    function slash(
+./horizon/contracts/staking/HorizonStaking.sol-354-        address serviceProvider,
+./horizon/contracts/staking/HorizonStaking.sol-355-        uint256 tokens,
+./horizon/contracts/staking/HorizonStaking.sol-356-        uint256 tokensVerifier,
+./horizon/contracts/staking/HorizonStaking.sol-357-        address verifierDestination
+./horizon/contracts/staking/HorizonStaking.sol:358:    ) external override notPaused {
+--
+./horizon/contracts/staking/HorizonStaking.sol-443-        address serviceProvider,
+./horizon/contracts/staking/HorizonStaking.sol-444-        address verifier,
+./horizon/contracts/staking/HorizonStaking.sol-445-        uint256 tokens,
+./horizon/contracts/staking/HorizonStaking.sol-446-        uint32 maxVerifierCut,
+./horizon/contracts/staking/HorizonStaking.sol-447-        uint64 thawingPeriod
+./horizon/contracts/staking/HorizonStaking.sol:448:    ) external override notPaused onlyAuthorized(serviceProvider, verifier) {
+--
+./horizon/contracts/staking/HorizonStaking.sol-490-    /// @inheritdoc IHorizonStakingMain
+./horizon/contracts/staking/HorizonStaking.sol-491-    function isAuthorized(
+./horizon/contracts/staking/HorizonStaking.sol-492-        address serviceProvider,
+./horizon/contracts/staking/HorizonStaking.sol-493-        address verifier,
+./horizon/contracts/staking/HorizonStaking.sol-494-        address operator
+--
+./horizon/contracts/staking/HorizonStakingBase.sol-80-    /// @inheritdoc IHorizonStakingBase
+./horizon/contracts/staking/HorizonStakingBase.sol-81-    /// @dev Removes deprecated fields from the return value.
+./horizon/contracts/staking/HorizonStakingBase.sol-82-    function getDelegationPool(
+./horizon/contracts/staking/HorizonStakingBase.sol-83-        address serviceProvider,
+./horizon/contracts/staking/HorizonStakingBase.sol-84-        address verifier
+--
+./horizon/contracts/staking/HorizonStakingBase.sol-97-    /// @dev Removes deprecated fields from the return value.
+./horizon/contracts/staking/HorizonStakingBase.sol-98-    function getDelegation(
+./horizon/contracts/staking/HorizonStakingBase.sol-99-        address serviceProvider,
+./horizon/contracts/staking/HorizonStakingBase.sol-100-        address verifier,
+./horizon/contracts/staking/HorizonStakingBase.sol-101-        address delegator
+--
+./horizon/contracts/staking/HorizonStakingBase.sol-109-    /// @inheritdoc IHorizonStakingBase
+./horizon/contracts/staking/HorizonStakingBase.sol-110-    function getDelegationFeeCut(
+./horizon/contracts/staking/HorizonStakingBase.sol-111-        address serviceProvider,
+./horizon/contracts/staking/HorizonStakingBase.sol-112-        address verifier,
+./horizon/contracts/staking/HorizonStakingBase.sol-113-        IGraphPayments.PaymentTypes paymentType
+--
+./horizon/contracts/staking/HorizonStakingBase.sol-123-    /// @inheritdoc IHorizonStakingBase
+./horizon/contracts/staking/HorizonStakingBase.sol-124-    function getTokensAvailable(
+./horizon/contracts/staking/HorizonStakingBase.sol-125-        address serviceProvider,
+./horizon/contracts/staking/HorizonStakingBase.sol-126-        address verifier,
+./horizon/contracts/staking/HorizonStakingBase.sol-127-        uint32 delegationRatio
+--
+./horizon/contracts/staking/HorizonStakingBase.sol-137-
+./horizon/contracts/staking/HorizonStakingBase.sol-138-    /// @inheritdoc IHorizonStakingBase
+./horizon/contracts/staking/HorizonStakingBase.sol-139-    function getProviderTokensAvailable(
+./horizon/contracts/staking/HorizonStakingBase.sol-140-        address serviceProvider,
+./horizon/contracts/staking/HorizonStakingBase.sol-141-        address verifier
+--
+./horizon/contracts/staking/HorizonStakingBase.sol-145-
+./horizon/contracts/staking/HorizonStakingBase.sol-146-    /// @inheritdoc IHorizonStakingBase
+./horizon/contracts/staking/HorizonStakingBase.sol-147-    function getDelegatedTokensAvailable(
+./horizon/contracts/staking/HorizonStakingBase.sol-148-        address serviceProvider,
+./horizon/contracts/staking/HorizonStakingBase.sol-149-        address verifier
+--
+./horizon/contracts/staking/HorizonStakingBase.sol-153-
+./horizon/contracts/staking/HorizonStakingBase.sol-154-    /// @inheritdoc IHorizonStakingBase
+./horizon/contracts/staking/HorizonStakingBase.sol-155-    function getThawRequest(
+./horizon/contracts/staking/HorizonStakingBase.sol-156-        ThawRequestType requestType,
+./horizon/contracts/staking/HorizonStakingBase.sol-157-        bytes32 thawRequestId
+--
+./horizon/contracts/staking/HorizonStakingBase.sol-163-    function getThawRequestList(
+./horizon/contracts/staking/HorizonStakingBase.sol-164-        ThawRequestType requestType,
+./horizon/contracts/staking/HorizonStakingBase.sol-165-        address serviceProvider,
+./horizon/contracts/staking/HorizonStakingBase.sol-166-        address verifier,
+./horizon/contracts/staking/HorizonStakingBase.sol-167-        address owner
+--
+./horizon/contracts/staking/HorizonStakingBase.sol-173-    function getThawedTokens(
+./horizon/contracts/staking/HorizonStakingBase.sol-174-        ThawRequestType requestType,
+./horizon/contracts/staking/HorizonStakingBase.sol-175-        address serviceProvider,
+./horizon/contracts/staking/HorizonStakingBase.sol-176-        address verifier,
+./horizon/contracts/staking/HorizonStakingBase.sol-177-        address owner
+--
+./horizon/contracts/utilities/Authorizable.sol-48-     * @return thawEndTimestamp The timestamp when the thawing period ends
+./horizon/contracts/utilities/Authorizable.sol-49-     * @return revoked Whether the authorization has been revoked
+./horizon/contracts/utilities/Authorizable.sol-50-     */
+./horizon/contracts/utilities/Authorizable.sol-51-    function authorizations(
+./horizon/contracts/utilities/Authorizable.sol-52-        address signer
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-69-    /// @inheritdoc IRecurringAgreementHelper
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-70-    function auditProviders(
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-71-        IAgreementCollector collector,
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-72-        uint256 offset,
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-73-        uint256 count
+--
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-77-
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-78-    /// @inheritdoc IRecurringAgreementHelper
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-79-    function auditProvider(
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-80-        IAgreementCollector collector,
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-81-        address provider
+--
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-101-    function getAgreements(
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-102-        IAgreementCollector collector,
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-103-        address provider,
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-104-        uint256 offset,
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-105-        uint256 count
+--
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-137-    /// @inheritdoc IRecurringAgreementHelper
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-138-    function getProviders(
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-139-        IAgreementCollector collector,
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-140-        uint256 offset,
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-141-        uint256 count
+--
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-153-
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-154-    /// @inheritdoc IRecurringAgreementHelper
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-155-    function checkStaleness(
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-156-        IAgreementCollector collector,
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-157-        address provider
+--
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-177-
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-178-    /// @inheritdoc IRecurringAgreementHelper
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-179-    function reconcile(
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-180-        IAgreementCollector collector,
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-181-        address provider
+./issuance/contracts/agreement/RecurringAgreementHelper.sol:182:    ) external returns (uint256 removed, bool providerExists) {
+--
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-185-    }
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-186-
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-187-    /// @inheritdoc IRecurringAgreementHelper
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-188-    function reconcileCollector(
+./issuance/contracts/agreement/RecurringAgreementHelper.sol-189-        IAgreementCollector collector
+./issuance/contracts/agreement/RecurringAgreementHelper.sol:190:    ) external returns (uint256 removed, bool collectorExists) {
+--
+./issuance/contracts/agreement/RecurringAgreementManager.sol-291-    /// in a standalone transaction to avoid interleaving with collection in the same block.
+./issuance/contracts/agreement/RecurringAgreementManager.sol-292-    /// Even if interleaved, the only effect is a one-block lag before the new allocator's
+./issuance/contracts/agreement/RecurringAgreementManager.sol-293-    /// distribution is picked up — corrected automatically on the next block.
+./issuance/contracts/agreement/RecurringAgreementManager.sol-294-    function setIssuanceAllocator(
+./issuance/contracts/agreement/RecurringAgreementManager.sol-295-        IIssuanceAllocationDistribution newIssuanceAllocator
+./issuance/contracts/agreement/RecurringAgreementManager.sol:296:    ) external virtual override onlyRole(GOVERNOR_ROLE) {
+--
+./issuance/contracts/agreement/RecurringAgreementManager.sol-314-
+./issuance/contracts/agreement/RecurringAgreementManager.sol-315-    /// @inheritdoc IAgreementOwner
+./issuance/contracts/agreement/RecurringAgreementManager.sol-316-    function beforeCollection(
+./issuance/contracts/agreement/RecurringAgreementManager.sol-317-        bytes16 agreementId,
+./issuance/contracts/agreement/RecurringAgreementManager.sol-318-        uint256 tokensToCollect
+./issuance/contracts/agreement/RecurringAgreementManager.sol:319:    ) external override whenNotPaused nonReentrant {
+--
+./issuance/contracts/agreement/RecurringAgreementManager.sol-338-
+./issuance/contracts/agreement/RecurringAgreementManager.sol-339-    /// @inheritdoc IAgreementOwner
+./issuance/contracts/agreement/RecurringAgreementManager.sol-340-    function afterCollection(
+./issuance/contracts/agreement/RecurringAgreementManager.sol-341-        bytes16 agreementId,
+./issuance/contracts/agreement/RecurringAgreementManager.sol-342-        uint256 /* tokensCollected */
+./issuance/contracts/agreement/RecurringAgreementManager.sol:343:    ) external override whenNotPaused nonReentrant {
+--
+./issuance/contracts/agreement/RecurringAgreementManager.sol-349-    /// @inheritdoc IRecurringAgreementManagement
+./issuance/contracts/agreement/RecurringAgreementManager.sol-350-    function offerAgreement(
+./issuance/contracts/agreement/RecurringAgreementManager.sol-351-        IAgreementCollector collector,
+./issuance/contracts/agreement/RecurringAgreementManager.sol-352-        uint8 offerType,
+./issuance/contracts/agreement/RecurringAgreementManager.sol-353-        bytes calldata offerData
+./issuance/contracts/agreement/RecurringAgreementManager.sol:354:    ) external onlyRole(AGREEMENT_MANAGER_ROLE) nonReentrant returns (bytes16 agreementId) {
+--
+./issuance/contracts/agreement/RecurringAgreementManager.sol-368-
+./issuance/contracts/agreement/RecurringAgreementManager.sol-369-    /// @inheritdoc IRecurringAgreementManagement
+./issuance/contracts/agreement/RecurringAgreementManager.sol-370-    function forceRemoveAgreement(
+./issuance/contracts/agreement/RecurringAgreementManager.sol-371-        IAgreementCollector collector,
+./issuance/contracts/agreement/RecurringAgreementManager.sol-372-        bytes16 agreementId
+./issuance/contracts/agreement/RecurringAgreementManager.sol:373:    ) external onlyRole(OPERATOR_ROLE) nonReentrant {
+--
+./issuance/contracts/agreement/RecurringAgreementManager.sol-400-    function cancelAgreement(
+./issuance/contracts/agreement/RecurringAgreementManager.sol-401-        IAgreementCollector collector,
+./issuance/contracts/agreement/RecurringAgreementManager.sol-402-        bytes16 agreementId,
+./issuance/contracts/agreement/RecurringAgreementManager.sol-403-        bytes32 versionHash,
+./issuance/contracts/agreement/RecurringAgreementManager.sol-404-        uint16 options
+./issuance/contracts/agreement/RecurringAgreementManager.sol:405:    ) external onlyRole(AGREEMENT_MANAGER_ROLE) nonReentrant {
+--
+./issuance/contracts/agreement/RecurringAgreementManager.sol-410-
+./issuance/contracts/agreement/RecurringAgreementManager.sol-411-    /// @inheritdoc IRecurringAgreementManagement
+./issuance/contracts/agreement/RecurringAgreementManager.sol-412-    function reconcileAgreement(
+./issuance/contracts/agreement/RecurringAgreementManager.sol-413-        IAgreementCollector collector,
+./issuance/contracts/agreement/RecurringAgreementManager.sol-414-        bytes16 agreementId
+./issuance/contracts/agreement/RecurringAgreementManager.sol:415:    ) external whenNotPaused nonReentrant returns (bool tracked) {
+--
+./issuance/contracts/agreement/RecurringAgreementManager.sol-418-
+./issuance/contracts/agreement/RecurringAgreementManager.sol-419-    /// @inheritdoc IRecurringAgreementManagement
+./issuance/contracts/agreement/RecurringAgreementManager.sol-420-    function reconcileProvider(
+./issuance/contracts/agreement/RecurringAgreementManager.sol-421-        IAgreementCollector collector,
+./issuance/contracts/agreement/RecurringAgreementManager.sol-422-        address provider
+./issuance/contracts/agreement/RecurringAgreementManager.sol:423:    ) external whenNotPaused nonReentrant returns (bool tracked) {
+--
+./issuance/contracts/agreement/RecurringAgreementManager.sol-517-
+./issuance/contracts/agreement/RecurringAgreementManager.sol-518-    /// @inheritdoc IRecurringAgreements
+./issuance/contracts/agreement/RecurringAgreementManager.sol-519-    function getEscrowAccount(
+./issuance/contracts/agreement/RecurringAgreementManager.sol-520-        IAgreementCollector collector,
+./issuance/contracts/agreement/RecurringAgreementManager.sol-521-        address provider
+--
+./issuance/contracts/agreement/RecurringAgreementManager.sol-525-
+./issuance/contracts/agreement/RecurringAgreementManager.sol-526-    /// @inheritdoc IRecurringAgreements
+./issuance/contracts/agreement/RecurringAgreementManager.sol-527-    function getAgreementMaxNextClaim(
+./issuance/contracts/agreement/RecurringAgreementManager.sol-528-        IAgreementCollector collector,
+./issuance/contracts/agreement/RecurringAgreementManager.sol-529-        bytes16 agreementId
+--
+./issuance/contracts/agreement/RecurringAgreementManager.sol-533-
+./issuance/contracts/agreement/RecurringAgreementManager.sol-534-    /// @inheritdoc IRecurringAgreements
+./issuance/contracts/agreement/RecurringAgreementManager.sol-535-    function getAgreementInfo(
+./issuance/contracts/agreement/RecurringAgreementManager.sol-536-        IAgreementCollector collector,
+./issuance/contracts/agreement/RecurringAgreementManager.sol-537-        bytes16 agreementId
+--
+./issuance/contracts/agreement/RecurringAgreementManager.sol-547-    /// @inheritdoc IRecurringAgreements
+./issuance/contracts/agreement/RecurringAgreementManager.sol-548-    function getAgreementAt(
+./issuance/contracts/agreement/RecurringAgreementManager.sol-549-        IAgreementCollector collector,
+./issuance/contracts/agreement/RecurringAgreementManager.sol-550-        address provider,
+./issuance/contracts/agreement/RecurringAgreementManager.sol-551-        uint256 index
+--
+./issuance/contracts/allocate/DirectAllocation.sol-132-    }
+./issuance/contracts/allocate/DirectAllocation.sol-133-
+./issuance/contracts/allocate/DirectAllocation.sol-134-    /// @inheritdoc IIssuanceTarget
+./issuance/contracts/allocate/DirectAllocation.sol-135-    function setIssuanceAllocator(
+./issuance/contracts/allocate/DirectAllocation.sol-136-        IIssuanceAllocationDistribution newIssuanceAllocator
+./issuance/contracts/allocate/DirectAllocation.sol:137:    ) external virtual override onlyRole(GOVERNOR_ROLE) {
+--
+./issuance/contracts/allocate/IssuanceAllocator.sol-431-    /**
+./issuance/contracts/allocate/IssuanceAllocator.sol-432-     * @inheritdoc IIssuanceAllocationAdministration
+./issuance/contracts/allocate/IssuanceAllocator.sol-433-     */
+./issuance/contracts/allocate/IssuanceAllocator.sol-434-    function distributePendingIssuance(
+./issuance/contracts/allocate/IssuanceAllocator.sol-435-        uint256 toBlockNumber
+./issuance/contracts/allocate/IssuanceAllocator.sol:436:    ) external override onlyRole(GOVERNOR_ROLE) nonReentrant returns (uint256) {
+--
+./issuance/contracts/allocate/IssuanceAllocator.sol-581-    /**
+./issuance/contracts/allocate/IssuanceAllocator.sol-582-     * @inheritdoc IIssuanceAllocationAdministration
+./issuance/contracts/allocate/IssuanceAllocator.sol-583-     */
+./issuance/contracts/allocate/IssuanceAllocator.sol-584-    function setIssuancePerBlock(
+./issuance/contracts/allocate/IssuanceAllocator.sol-585-        uint256 newIssuancePerBlock
+./issuance/contracts/allocate/IssuanceAllocator.sol:586:    ) external override onlyRole(GOVERNOR_ROLE) nonReentrant returns (bool) {
+--
+./issuance/contracts/allocate/IssuanceAllocator.sol-601-     * which block the new rate applies from.
+./issuance/contracts/allocate/IssuanceAllocator.sol-602-     */
+./issuance/contracts/allocate/IssuanceAllocator.sol-603-    function setIssuancePerBlock(
+./issuance/contracts/allocate/IssuanceAllocator.sol-604-        uint256 newIssuancePerBlock,
+./issuance/contracts/allocate/IssuanceAllocator.sol-605-        uint256 minDistributedBlock
+./issuance/contracts/allocate/IssuanceAllocator.sol:606:    ) external override onlyRole(GOVERNOR_ROLE) nonReentrant returns (bool) {
+--
+./issuance/contracts/allocate/IssuanceAllocator.sol-709-     * - Returns the block number that was set, always equal to blockNumber in current implementation
+./issuance/contracts/allocate/IssuanceAllocator.sol-710-     */
+./issuance/contracts/allocate/IssuanceAllocator.sol-711-    function forceTargetNoChangeNotificationBlock(
+./issuance/contracts/allocate/IssuanceAllocator.sol-712-        address target,
+./issuance/contracts/allocate/IssuanceAllocator.sol-713-        uint256 blockNumber
+./issuance/contracts/allocate/IssuanceAllocator.sol:714:    ) external override onlyRole(GOVERNOR_ROLE) returns (uint256) {
+--
+./issuance/contracts/allocate/IssuanceAllocator.sol-726-     * @inheritdoc IIssuanceAllocationAdministration
+./issuance/contracts/allocate/IssuanceAllocator.sol-727-     */
+./issuance/contracts/allocate/IssuanceAllocator.sol-728-    function setTargetAllocation(
+./issuance/contracts/allocate/IssuanceAllocator.sol-729-        IIssuanceTarget target,
+./issuance/contracts/allocate/IssuanceAllocator.sol-730-        uint256 allocatorMintingRate
+./issuance/contracts/allocate/IssuanceAllocator.sol:731:    ) external override onlyRole(GOVERNOR_ROLE) nonReentrant returns (bool) {
+--
+./issuance/contracts/allocate/IssuanceAllocator.sol-737-     */
+./issuance/contracts/allocate/IssuanceAllocator.sol-738-    function setTargetAllocation(
+./issuance/contracts/allocate/IssuanceAllocator.sol-739-        IIssuanceTarget target,
+./issuance/contracts/allocate/IssuanceAllocator.sol-740-        uint256 allocatorMintingRate,
+./issuance/contracts/allocate/IssuanceAllocator.sol-741-        uint256 selfMintingRate
+./issuance/contracts/allocate/IssuanceAllocator.sol:742:    ) external override onlyRole(GOVERNOR_ROLE) nonReentrant returns (bool) {
+--
+./issuance/contracts/allocate/IssuanceAllocator.sol-760-    function setTargetAllocation(
+./issuance/contracts/allocate/IssuanceAllocator.sol-761-        IIssuanceTarget target,
+./issuance/contracts/allocate/IssuanceAllocator.sol-762-        uint256 allocatorMintingRate,
+./issuance/contracts/allocate/IssuanceAllocator.sol-763-        uint256 selfMintingRate,
+./issuance/contracts/allocate/IssuanceAllocator.sol-764-        uint256 minDistributedBlock
+./issuance/contracts/allocate/IssuanceAllocator.sol:765:    ) external override onlyRole(GOVERNOR_ROLE) nonReentrant returns (bool) {
+--
+./issuance/contracts/allocate/IssuanceAllocator.sol-769-    /**
+./issuance/contracts/allocate/IssuanceAllocator.sol-770-     * @inheritdoc IIssuanceAllocationAdministration
+./issuance/contracts/allocate/IssuanceAllocator.sol-771-     */
+./issuance/contracts/allocate/IssuanceAllocator.sol-772-    function setDefaultTarget(
+./issuance/contracts/allocate/IssuanceAllocator.sol-773-        address newAddress
+./issuance/contracts/allocate/IssuanceAllocator.sol:774:    ) external override onlyRole(GOVERNOR_ROLE) nonReentrant returns (bool) {
+--
+./issuance/contracts/allocate/IssuanceAllocator.sol-779-     * @inheritdoc IIssuanceAllocationAdministration
+./issuance/contracts/allocate/IssuanceAllocator.sol-780-     */
+./issuance/contracts/allocate/IssuanceAllocator.sol-781-    function setDefaultTarget(
+./issuance/contracts/allocate/IssuanceAllocator.sol-782-        address newAddress,
+./issuance/contracts/allocate/IssuanceAllocator.sol-783-        uint256 minDistributedBlock
+./issuance/contracts/allocate/IssuanceAllocator.sol:784:    ) external override onlyRole(GOVERNOR_ROLE) nonReentrant returns (bool) {
+--
+./issuance/contracts/eligibility/RewardsEligibilityOracle.sol-178-     * @param oracleUpdateTimeout New timeout period in seconds
+./issuance/contracts/eligibility/RewardsEligibilityOracle.sol-179-     * @return True if the state is as requested (timeout is set to the specified value)
+./issuance/contracts/eligibility/RewardsEligibilityOracle.sol-180-     */
+./issuance/contracts/eligibility/RewardsEligibilityOracle.sol-181-    function setOracleUpdateTimeout(
+./issuance/contracts/eligibility/RewardsEligibilityOracle.sol-182-        uint256 oracleUpdateTimeout
+./issuance/contracts/eligibility/RewardsEligibilityOracle.sol:183:    ) external override onlyRole(OPERATOR_ROLE) returns (bool) {
+--
+./issuance/contracts/eligibility/RewardsEligibilityOracle.sol-214-    }
+./issuance/contracts/eligibility/RewardsEligibilityOracle.sol-215-
+./issuance/contracts/eligibility/RewardsEligibilityOracle.sol-216-    /// @inheritdoc IRewardsEligibilityAdministration
+./issuance/contracts/eligibility/RewardsEligibilityOracle.sol-217-    function setIndexerRetentionPeriod(
+./issuance/contracts/eligibility/RewardsEligibilityOracle.sol-218-        uint256 indexerRetentionPeriod
+./issuance/contracts/eligibility/RewardsEligibilityOracle.sol:219:    ) external override onlyRole(OPERATOR_ROLE) returns (bool) {
+--
+./issuance/contracts/eligibility/RewardsEligibilityOracle.sol-237-     * @return Number of indexers whose eligibility renewal timestamp was updated
+./issuance/contracts/eligibility/RewardsEligibilityOracle.sol-238-     */
+./issuance/contracts/eligibility/RewardsEligibilityOracle.sol-239-    function renewIndexerEligibility(
+./issuance/contracts/eligibility/RewardsEligibilityOracle.sol-240-        address[] calldata indexers,
+./issuance/contracts/eligibility/RewardsEligibilityOracle.sol-241-        bytes calldata data
+./issuance/contracts/eligibility/RewardsEligibilityOracle.sol:242:    ) external override onlyRole(ORACLE_ROLE) returns (uint256) {
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+./subgraph-service/contracts/DisputeManager.sol-113-        address arbitrator_,
+./subgraph-service/contracts/DisputeManager.sol-114-        uint64 disputePeriod_,
+./subgraph-service/contracts/DisputeManager.sol-115-        uint256 disputeDeposit_,
+./subgraph-service/contracts/DisputeManager.sol-116-        uint32 fishermanRewardCut_,
+./subgraph-service/contracts/DisputeManager.sol-117-        uint32 maxSlashingCut_
+./subgraph-service/contracts/DisputeManager.sol:118:    ) external override initializer {
+--
+./subgraph-service/contracts/DisputeManager.sol-129-    /// @inheritdoc IDisputeManager
+./subgraph-service/contracts/DisputeManager.sol-130-    function createIndexingDispute(
+./subgraph-service/contracts/DisputeManager.sol-131-        address allocationId,
+./subgraph-service/contracts/DisputeManager.sol-132-        bytes32 poi,
+./subgraph-service/contracts/DisputeManager.sol-133-        uint256 blockNumber
+./subgraph-service/contracts/DisputeManager.sol:134:    ) external override returns (bytes32) {
+--
+./subgraph-service/contracts/DisputeManager.sol-143-    function createIndexingFeeDisputeV1(
+./subgraph-service/contracts/DisputeManager.sol-144-        bytes16 agreementId,
+./subgraph-service/contracts/DisputeManager.sol-145-        bytes32 poi,
+./subgraph-service/contracts/DisputeManager.sol-146-        uint256 entities,
+./subgraph-service/contracts/DisputeManager.sol-147-        uint256 blockNumber
+./subgraph-service/contracts/DisputeManager.sol:148:    ) external override returns (bytes32) {
+--
+./subgraph-service/contracts/DisputeManager.sol-170-
+./subgraph-service/contracts/DisputeManager.sol-171-    /// @inheritdoc IDisputeManager
+./subgraph-service/contracts/DisputeManager.sol-172-    function createQueryDisputeConflict(
+./subgraph-service/contracts/DisputeManager.sol-173-        bytes calldata attestationData1,
+./subgraph-service/contracts/DisputeManager.sol-174-        bytes calldata attestationData2
+./subgraph-service/contracts/DisputeManager.sol:175:    ) external override returns (bytes32, bytes32) {
+--
+./subgraph-service/contracts/DisputeManager.sol-222-
+./subgraph-service/contracts/DisputeManager.sol-223-    /// @inheritdoc IDisputeManager
+./subgraph-service/contracts/DisputeManager.sol-224-    function acceptDispute(
+./subgraph-service/contracts/DisputeManager.sol-225-        bytes32 disputeId,
+./subgraph-service/contracts/DisputeManager.sol-226-        uint256 tokensSlash
+./subgraph-service/contracts/DisputeManager.sol:227:    ) external override onlyArbitrator onlyPendingDispute(disputeId) {
+--
+./subgraph-service/contracts/DisputeManager.sol-234-    function acceptDisputeConflict(
+./subgraph-service/contracts/DisputeManager.sol-235-        bytes32 disputeId,
+./subgraph-service/contracts/DisputeManager.sol-236-        uint256 tokensSlash,
+./subgraph-service/contracts/DisputeManager.sol-237-        bool acceptDisputeInConflict,
+./subgraph-service/contracts/DisputeManager.sol-238-        uint256 tokensSlashRelated
+./subgraph-service/contracts/DisputeManager.sol:239:    ) external override onlyArbitrator onlyPendingDispute(disputeId) {
+--
+./subgraph-service/contracts/DisputeManager.sol-330-
+./subgraph-service/contracts/DisputeManager.sol-331-    /// @inheritdoc IDisputeManager
+./subgraph-service/contracts/DisputeManager.sol-332-    function areConflictingAttestations(
+./subgraph-service/contracts/DisputeManager.sol-333-        IAttestation.State calldata attestation1,
+./subgraph-service/contracts/DisputeManager.sol-334-        IAttestation.State calldata attestation2
+--
+./subgraph-service/contracts/libraries/AllocationHandler.sol-243-        mapping(address allocationId => IAllocation.State allocation) storage _allocations,
+./subgraph-service/contracts/libraries/AllocationHandler.sol-244-        mapping(address allocationId => ILegacyAllocation.State allocation) storage _legacyAllocations,
+./subgraph-service/contracts/libraries/AllocationHandler.sol-245-        mapping(address indexer => uint256 tokens) storage allocationProvisionTracker,
+./subgraph-service/contracts/libraries/AllocationHandler.sol-246-        mapping(bytes32 subgraphDeploymentId => uint256 tokens) storage _subgraphAllocatedTokens,
+./subgraph-service/contracts/libraries/AllocationHandler.sol-247-        AllocateParams calldata params
+./subgraph-service/contracts/libraries/AllocationHandler.sol:248:    ) external {
+--
+./subgraph-service/contracts/libraries/AllocationHandler.sol-322-    function presentPOI(
+./subgraph-service/contracts/libraries/AllocationHandler.sol-323-        mapping(address allocationId => IAllocation.State allocation) storage _allocations,
+./subgraph-service/contracts/libraries/AllocationHandler.sol-324-        mapping(address indexer => uint256 tokens) storage allocationProvisionTracker,
+./subgraph-service/contracts/libraries/AllocationHandler.sol-325-        mapping(bytes32 subgraphDeploymentId => uint256 tokens) storage _subgraphAllocatedTokens,
+./subgraph-service/contracts/libraries/AllocationHandler.sol-326-        PresentParams calldata params
+./subgraph-service/contracts/libraries/AllocationHandler.sol:327:    ) external returns (uint256 rewardsCollected, bool allocationDownsized) {
+--
+./subgraph-service/contracts/libraries/AllocationHandler.sol-439-        mapping(address indexer => uint256 tokens) storage allocationProvisionTracker,
+./subgraph-service/contracts/libraries/AllocationHandler.sol-440-        mapping(bytes32 subgraphDeploymentId => uint256 tokens) storage _subgraphAllocatedTokens,
+./subgraph-service/contracts/libraries/AllocationHandler.sol-441-        IRewardsManager graphRewardsManager,
+./subgraph-service/contracts/libraries/AllocationHandler.sol-442-        address _allocationId,
+./subgraph-service/contracts/libraries/AllocationHandler.sol-443-        bool _forceClosed
+./subgraph-service/contracts/libraries/AllocationHandler.sol:444:    ) external {
+--
+./subgraph-service/contracts/libraries/AllocationHandler.sol-485-        IRewardsManager graphRewardsManager,
+./subgraph-service/contracts/libraries/AllocationHandler.sol-486-        address _allocationId,
+./subgraph-service/contracts/libraries/AllocationHandler.sol-487-        uint256 _tokens,
+./subgraph-service/contracts/libraries/AllocationHandler.sol-488-        uint32 _delegationRatio,
+./subgraph-service/contracts/libraries/AllocationHandler.sol-489-        uint256 _maxPOIStaleness
+./subgraph-service/contracts/libraries/AllocationHandler.sol:490:    ) external {
+--
+./subgraph-service/contracts/libraries/AllocationHandler.sol-594-    function isOverAllocated(
+./subgraph-service/contracts/libraries/AllocationHandler.sol-595-        mapping(address indexer => uint256 tokens) storage allocationProvisionTracker,
+./subgraph-service/contracts/libraries/AllocationHandler.sol-596-        IHorizonStaking graphStaking,
+./subgraph-service/contracts/libraries/AllocationHandler.sol-597-        address _indexer,
+./subgraph-service/contracts/libraries/AllocationHandler.sol-598-        uint32 _delegationRatio
+--
+./subgraph-service/contracts/libraries/IndexingAgreement.sol-285-        StorageManager storage self,
+./subgraph-service/contracts/libraries/IndexingAgreement.sol-286-        mapping(address allocationId => IAllocation.State allocation) storage allocations,
+./subgraph-service/contracts/libraries/IndexingAgreement.sol-287-        address allocationId,
+./subgraph-service/contracts/libraries/IndexingAgreement.sol-288-        IRecurringCollector.RecurringCollectionAgreement calldata rca,
+./subgraph-service/contracts/libraries/IndexingAgreement.sol-289-        bytes calldata authData
+./subgraph-service/contracts/libraries/IndexingAgreement.sol:290:    ) external returns (bytes16) {
+--
+./subgraph-service/contracts/libraries/IndexingAgreement.sol-376-    function update(
+./subgraph-service/contracts/libraries/IndexingAgreement.sol-377-        StorageManager storage self,
+./subgraph-service/contracts/libraries/IndexingAgreement.sol-378-        address indexer,
+./subgraph-service/contracts/libraries/IndexingAgreement.sol-379-        IRecurringCollector.RecurringCollectionAgreementUpdate calldata rcau,
+./subgraph-service/contracts/libraries/IndexingAgreement.sol-380-        bytes calldata authData
+./subgraph-service/contracts/libraries/IndexingAgreement.sol:381:    ) external {
+--
+./subgraph-service/contracts/libraries/IndexingAgreement.sol-532-     */
+./subgraph-service/contracts/libraries/IndexingAgreement.sol-533-    function collect(
+./subgraph-service/contracts/libraries/IndexingAgreement.sol-534-        StorageManager storage self,
+./subgraph-service/contracts/libraries/IndexingAgreement.sol-535-        mapping(address allocationId => IAllocation.State allocation) storage allocations,
+./subgraph-service/contracts/libraries/IndexingAgreement.sol-536-        CollectParams calldata params
+./subgraph-service/contracts/libraries/IndexingAgreement.sol:537:    ) external returns (address, uint256) {
+--
+./subgraph-service/contracts/libraries/IndexingAgreement.sol-602-     * @return The indexing agreement wrapper containing the agreement state and collector agreement data
+./subgraph-service/contracts/libraries/IndexingAgreement.sol-603-     */
+./subgraph-service/contracts/libraries/IndexingAgreement.sol-604-    function get(
+./subgraph-service/contracts/libraries/IndexingAgreement.sol-605-        StorageManager storage self,
+./subgraph-service/contracts/libraries/IndexingAgreement.sol-606-        bytes16 agreementId
+--
+./subgraph-service/contracts/libraries/IndexingAgreementDecoder.sol-38-     * @param data The data to decode.
+./subgraph-service/contracts/libraries/IndexingAgreementDecoder.sol-39-     * @return The decoded data. See {IndexingAgreement.AcceptIndexingAgreementMetadata}
+./subgraph-service/contracts/libraries/IndexingAgreementDecoder.sol-40-     */
+./subgraph-service/contracts/libraries/IndexingAgreementDecoder.sol-41-    function decodeRCAMetadata(
+./subgraph-service/contracts/libraries/IndexingAgreementDecoder.sol-42-        bytes memory data
+--
+./subgraph-service/contracts/libraries/IndexingAgreementDecoder.sol-56-     * @param data The data to decode.
+./subgraph-service/contracts/libraries/IndexingAgreementDecoder.sol-57-     * @return The decoded data. See {IndexingAgreement.UpdateIndexingAgreementMetadata}
+./subgraph-service/contracts/libraries/IndexingAgreementDecoder.sol-58-     */
+./subgraph-service/contracts/libraries/IndexingAgreementDecoder.sol-59-    function decodeRCAUMetadata(
+./subgraph-service/contracts/libraries/IndexingAgreementDecoder.sol-60-        bytes memory data
+--
+./subgraph-service/contracts/libraries/IndexingAgreementDecoder.sol-74-     * @param data The data to decode.
+./subgraph-service/contracts/libraries/IndexingAgreementDecoder.sol-75-     * @return The decoded data structure. See {IndexingAgreement.CollectIndexingFeeDataV1}
+./subgraph-service/contracts/libraries/IndexingAgreementDecoder.sol-76-     */
+./subgraph-service/contracts/libraries/IndexingAgreementDecoder.sol-77-    function decodeCollectIndexingFeeDataV1(
+./subgraph-service/contracts/libraries/IndexingAgreementDecoder.sol-78-        bytes memory data
+--
+./subgraph-service/contracts/libraries/IndexingAgreementDecoder.sol-92-     * @param data The data to decode.
+./subgraph-service/contracts/libraries/IndexingAgreementDecoder.sol-93-     * @return The decoded data structure. See {IndexingAgreement.IndexingAgreementTermsV1}
+./subgraph-service/contracts/libraries/IndexingAgreementDecoder.sol-94-     */
+./subgraph-service/contracts/libraries/IndexingAgreementDecoder.sol-95-    function decodeIndexingAgreementTermsV1(
+./subgraph-service/contracts/libraries/IndexingAgreementDecoder.sol-96-        bytes memory data
+--
+./subgraph-service/contracts/libraries/IndexingAgreementDecoderRaw.sol-25-     * @param data The data to decode
+./subgraph-service/contracts/libraries/IndexingAgreementDecoderRaw.sol-26-     * @return The decoded data
+./subgraph-service/contracts/libraries/IndexingAgreementDecoderRaw.sol-27-     */
+./subgraph-service/contracts/libraries/IndexingAgreementDecoderRaw.sol-28-    function decodeRCAMetadata(
+./subgraph-service/contracts/libraries/IndexingAgreementDecoderRaw.sol-29-        bytes calldata data
+--
+./subgraph-service/contracts/libraries/IndexingAgreementDecoderRaw.sol-37-     * @param data The data to decode
+./subgraph-service/contracts/libraries/IndexingAgreementDecoderRaw.sol-38-     * @return The decoded data
+./subgraph-service/contracts/libraries/IndexingAgreementDecoderRaw.sol-39-     */
+./subgraph-service/contracts/libraries/IndexingAgreementDecoderRaw.sol-40-    function decodeRCAUMetadata(
+./subgraph-service/contracts/libraries/IndexingAgreementDecoderRaw.sol-41-        bytes calldata data
+--
+./subgraph-service/contracts/libraries/IndexingAgreementDecoderRaw.sol-50-     * @return The decoded collect indexing fee V1 data
+./subgraph-service/contracts/libraries/IndexingAgreementDecoderRaw.sol-51-     *
+./subgraph-service/contracts/libraries/IndexingAgreementDecoderRaw.sol-52-     */
+./subgraph-service/contracts/libraries/IndexingAgreementDecoderRaw.sol-53-    function decodeCollectIndexingFeeDataV1(
+./subgraph-service/contracts/libraries/IndexingAgreementDecoderRaw.sol-54-        bytes memory data
+--
+./subgraph-service/contracts/libraries/IndexingAgreementDecoderRaw.sol-62-     * @param data The data to decode
+./subgraph-service/contracts/libraries/IndexingAgreementDecoderRaw.sol-63-     * @return The decoded indexing agreement terms
+./subgraph-service/contracts/libraries/IndexingAgreementDecoderRaw.sol-64-     */
+./subgraph-service/contracts/libraries/IndexingAgreementDecoderRaw.sol-65-    function decodeIndexingAgreementTermsV1(
+./subgraph-service/contracts/libraries/IndexingAgreementDecoderRaw.sol-66-        bytes memory data
+--
+./subgraph-service/contracts/SubgraphService.sol-99-    function initialize(
+./subgraph-service/contracts/SubgraphService.sol-100-        address owner,
+./subgraph-service/contracts/SubgraphService.sol-101-        uint256 minimumProvisionTokens,
+./subgraph-service/contracts/SubgraphService.sol-102-        uint32 maximumDelegationRatio,
+./subgraph-service/contracts/SubgraphService.sol-103-        uint256 stakeToFeesRatio_
+./subgraph-service/contracts/SubgraphService.sol:104:    ) external initializer {
+--
+./subgraph-service/contracts/SubgraphService.sol-162-     */
+./subgraph-service/contracts/SubgraphService.sol-163-    /// @inheritdoc IDataService
+./subgraph-service/contracts/SubgraphService.sol-164-    function acceptProvisionPendingParameters(
+./subgraph-service/contracts/SubgraphService.sol-165-        address indexer,
+./subgraph-service/contracts/SubgraphService.sol-166-        bytes calldata
+./subgraph-service/contracts/SubgraphService.sol:167:    ) external override enforceService(indexer, DEFAULT) {
+--
+./subgraph-service/contracts/SubgraphService.sol-195-     */
+./subgraph-service/contracts/SubgraphService.sol-196-    /// @inheritdoc IDataService
+./subgraph-service/contracts/SubgraphService.sol-197-    function startService(
+./subgraph-service/contracts/SubgraphService.sol-198-        address indexer,
+./subgraph-service/contracts/SubgraphService.sol-199-        bytes calldata data
+./subgraph-service/contracts/SubgraphService.sol:200:    ) external override enforceService(indexer, VALID_PROVISION | REGISTERED) {
+--
+./subgraph-service/contracts/SubgraphService.sol-273-    /// @inheritdoc IDataService
+./subgraph-service/contracts/SubgraphService.sol-274-    function collect(
+./subgraph-service/contracts/SubgraphService.sol-275-        address indexer,
+./subgraph-service/contracts/SubgraphService.sol-276-        IGraphPayments.PaymentTypes paymentType,
+./subgraph-service/contracts/SubgraphService.sol-277-        bytes calldata data
+./subgraph-service/contracts/SubgraphService.sol:278:    ) external override enforceService(indexer, VALID_PROVISION | REGISTERED) returns (uint256) {
+--
+./subgraph-service/contracts/SubgraphService.sol-321-    /// @inheritdoc ISubgraphService
+./subgraph-service/contracts/SubgraphService.sol-322-    function resizeAllocation(
+./subgraph-service/contracts/SubgraphService.sol-323-        address indexer,
+./subgraph-service/contracts/SubgraphService.sol-324-        address allocationId,
+./subgraph-service/contracts/SubgraphService.sol-325-        uint256 tokens
+./subgraph-service/contracts/SubgraphService.sol:326:    ) external enforceService(indexer, VALID_PROVISION | REGISTERED) {
+--
+./subgraph-service/contracts/SubgraphService.sol-407-     */
+./subgraph-service/contracts/SubgraphService.sol-408-    function acceptIndexingAgreement(
+./subgraph-service/contracts/SubgraphService.sol-409-        address allocationId,
+./subgraph-service/contracts/SubgraphService.sol-410-        IRecurringCollector.RecurringCollectionAgreement calldata rca,
+./subgraph-service/contracts/SubgraphService.sol-411-        bytes calldata signature
+./subgraph-service/contracts/SubgraphService.sol:412:    ) external enforceService(rca.serviceProvider, VALID_PROVISION | REGISTERED) returns (bytes16) {
+--
+./subgraph-service/contracts/SubgraphService.sol-429-     */
+./subgraph-service/contracts/SubgraphService.sol-430-    function updateIndexingAgreement(
+./subgraph-service/contracts/SubgraphService.sol-431-        address indexer,
+./subgraph-service/contracts/SubgraphService.sol-432-        IRecurringCollector.RecurringCollectionAgreementUpdate calldata rcau,
+./subgraph-service/contracts/SubgraphService.sol-433-        bytes calldata signature
+./subgraph-service/contracts/SubgraphService.sol:434:    ) external enforceService(indexer, VALID_PROVISION | REGISTERED) {
+--
+./subgraph-service/contracts/SubgraphService.sol-473-    }
+./subgraph-service/contracts/SubgraphService.sol-474-
+./subgraph-service/contracts/SubgraphService.sol-475-    /// @inheritdoc ISubgraphService
+./subgraph-service/contracts/SubgraphService.sol-476-    function getIndexingAgreement(
+./subgraph-service/contracts/SubgraphService.sol-477-        bytes16 agreementId
+--
+./subgraph-service/contracts/SubgraphService.sol-485-    }
+./subgraph-service/contracts/SubgraphService.sol-486-
+./subgraph-service/contracts/SubgraphService.sol-487-    /// @inheritdoc IRewardsIssuer
+./subgraph-service/contracts/SubgraphService.sol-488-    function getAllocationData(
+./subgraph-service/contracts/SubgraphService.sol-489-        address allocationId
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+--
+./token-distribution/contracts/GraphTokenLockManager.sol-107-        uint256 _endTime,
+./token-distribution/contracts/GraphTokenLockManager.sol-108-        uint256 _periods,
+./token-distribution/contracts/GraphTokenLockManager.sol-109-        uint256 _releaseStartTime,
+./token-distribution/contracts/GraphTokenLockManager.sol-110-        uint256 _vestingCliffTime,
+./token-distribution/contracts/GraphTokenLockManager.sol-111-        IGraphTokenLock.Revocability _revocable
+./token-distribution/contracts/GraphTokenLockManager.sol:112:    ) external override onlyOwner {
+--
+./token-distribution/contracts/GraphTokenLockManager.sol-253-     * @param _targets Address of the destination contract to call
+./token-distribution/contracts/GraphTokenLockManager.sol-254-     */
+./token-distribution/contracts/GraphTokenLockManager.sol-255-    function setAuthFunctionCallMany(
+./token-distribution/contracts/GraphTokenLockManager.sol-256-        string[] calldata _signatures,
+./token-distribution/contracts/GraphTokenLockManager.sol-257-        address[] calldata _targets
+./token-distribution/contracts/GraphTokenLockManager.sol:258:    ) external override onlyOwner {
+--
+./token-distribution/contracts/GraphTokenLockSimple.sol-33-        uint256 _endTime,
+./token-distribution/contracts/GraphTokenLockSimple.sol-34-        uint256 _periods,
+./token-distribution/contracts/GraphTokenLockSimple.sol-35-        uint256 _releaseStartTime,
+./token-distribution/contracts/GraphTokenLockSimple.sol-36-        uint256 _vestingCliffTime,
+./token-distribution/contracts/GraphTokenLockSimple.sol-37-        IGraphTokenLock.Revocability _revocable
+./token-distribution/contracts/GraphTokenLockSimple.sol:38:    ) external onlyOwner {
+--
+./token-distribution/contracts/GraphTokenLockWallet.sol-56-        uint256 _endTime,
+./token-distribution/contracts/GraphTokenLockWallet.sol-57-        uint256 _periods,
+./token-distribution/contracts/GraphTokenLockWallet.sol-58-        uint256 _releaseStartTime,
+./token-distribution/contracts/GraphTokenLockWallet.sol-59-        uint256 _vestingCliffTime,
+./token-distribution/contracts/GraphTokenLockWallet.sol-60-        IGraphTokenLock.Revocability _revocable
+./token-distribution/contracts/GraphTokenLockWallet.sol:61:    ) external {
+--
+./token-distribution/contracts/IGraphTokenLockManager.sol-23-        uint256 _endTime,
+./token-distribution/contracts/IGraphTokenLockManager.sol-24-        uint256 _periods,
+./token-distribution/contracts/IGraphTokenLockManager.sol-25-        uint256 _releaseStartTime,
+./token-distribution/contracts/IGraphTokenLockManager.sol-26-        uint256 _vestingCliffTime,
+./token-distribution/contracts/IGraphTokenLockManager.sol-27-        IGraphTokenLock.Revocability _revocable
+./token-distribution/contracts/IGraphTokenLockManager.sol:28:    ) external;
+--
+./token-distribution/contracts/L1GraphTokenLockTransferTool.sol-220-        uint256 _amount,
+./token-distribution/contracts/L1GraphTokenLockTransferTool.sol-221-        address _l2Beneficiary,
+./token-distribution/contracts/L1GraphTokenLockTransferTool.sol-222-        uint256 _maxGas,
+./token-distribution/contracts/L1GraphTokenLockTransferTool.sol-223-        uint256 _gasPriceBid,
+./token-distribution/contracts/L1GraphTokenLockTransferTool.sol-224-        uint256 _maxSubmissionCost
+./token-distribution/contracts/L1GraphTokenLockTransferTool.sol:225:    ) external {
+--
+./token-distribution/contracts/L2GraphTokenLockWallet.sol-43-    // Initializer when created from a message from L1
+./token-distribution/contracts/L2GraphTokenLockWallet.sol-44-    function initializeFromL1(
+./token-distribution/contracts/L2GraphTokenLockWallet.sol-45-        address _manager,
+./token-distribution/contracts/L2GraphTokenLockWallet.sol-46-        address _token,
+./token-distribution/contracts/L2GraphTokenLockWallet.sol-47-        L2GraphTokenLockManager.TransferredWalletData calldata _walletData
+./token-distribution/contracts/L2GraphTokenLockWallet.sol:48:    ) external {
+--
+./token-distribution/contracts/MinimalProxyFactory.sol-37-     */
+./token-distribution/contracts/MinimalProxyFactory.sol-38-    function getDeploymentAddress(
+./token-distribution/contracts/MinimalProxyFactory.sol-39-        bytes32 _salt,
+./token-distribution/contracts/MinimalProxyFactory.sol-40-        address _implementation,
+./token-distribution/contracts/MinimalProxyFactory.sol-41-        address _deployer
+--
+./token-distribution/contracts/tests/arbitrum/IBridge.sol-46-
+./token-distribution/contracts/tests/arbitrum/IBridge.sol-47-    function deliverMessageToInbox(
+./token-distribution/contracts/tests/arbitrum/IBridge.sol-48-        uint8 kind,
+./token-distribution/contracts/tests/arbitrum/IBridge.sol-49-        address sender,
+./token-distribution/contracts/tests/arbitrum/IBridge.sol-50-        bytes32 messageDataHash
+./token-distribution/contracts/tests/arbitrum/IBridge.sol:51:    ) external payable returns (uint256);
+./token-distribution/contracts/tests/arbitrum/IBridge.sol-52-
+./token-distribution/contracts/tests/arbitrum/IBridge.sol-53-    function executeCall(
+./token-distribution/contracts/tests/arbitrum/IBridge.sol-54-        address destAddr,
+./token-distribution/contracts/tests/arbitrum/IBridge.sol-55-        uint256 amount,
+./token-distribution/contracts/tests/arbitrum/IBridge.sol-56-        bytes calldata data
+./token-distribution/contracts/tests/arbitrum/IBridge.sol:57:    ) external returns (bool success, bytes memory returnData);
+--
+./token-distribution/contracts/tests/arbitrum/IInbox.sol-39-        uint256 gasPriceBid,
+./token-distribution/contracts/tests/arbitrum/IInbox.sol-40-        uint256 nonce,
+./token-distribution/contracts/tests/arbitrum/IInbox.sol-41-        address destAddr,
+./token-distribution/contracts/tests/arbitrum/IInbox.sol-42-        uint256 amount,
+./token-distribution/contracts/tests/arbitrum/IInbox.sol-43-        bytes calldata data
+./token-distribution/contracts/tests/arbitrum/IInbox.sol:44:    ) external returns (uint256);
+--
+./token-distribution/contracts/tests/arbitrum/IInbox.sol-47-        uint256 maxGas,
+./token-distribution/contracts/tests/arbitrum/IInbox.sol-48-        uint256 gasPriceBid,
+./token-distribution/contracts/tests/arbitrum/IInbox.sol-49-        address destAddr,
+./token-distribution/contracts/tests/arbitrum/IInbox.sol-50-        uint256 amount,
+./token-distribution/contracts/tests/arbitrum/IInbox.sol-51-        bytes calldata data
+./token-distribution/contracts/tests/arbitrum/IInbox.sol:52:    ) external returns (uint256);
+--
+./token-distribution/contracts/tests/arbitrum/IInbox.sol-55-        uint256 maxGas,
+./token-distribution/contracts/tests/arbitrum/IInbox.sol-56-        uint256 gasPriceBid,
+./token-distribution/contracts/tests/arbitrum/IInbox.sol-57-        uint256 nonce,
+./token-distribution/contracts/tests/arbitrum/IInbox.sol-58-        address destAddr,
+./token-distribution/contracts/tests/arbitrum/IInbox.sol-59-        bytes calldata data
+./token-distribution/contracts/tests/arbitrum/IInbox.sol:60:    ) external payable returns (uint256);
+--
+./token-distribution/contracts/tests/arbitrum/IInbox.sol-62-    function sendL1FundedContractTransaction(
+./token-distribution/contracts/tests/arbitrum/IInbox.sol-63-        uint256 maxGas,
+./token-distribution/contracts/tests/arbitrum/IInbox.sol-64-        uint256 gasPriceBid,
+./token-distribution/contracts/tests/arbitrum/IInbox.sol-65-        address destAddr,
+./token-distribution/contracts/tests/arbitrum/IInbox.sol-66-        bytes calldata data
+./token-distribution/contracts/tests/arbitrum/IInbox.sol:67:    ) external payable returns (uint256);
+--
+./token-distribution/contracts/tests/arbitrum/IInbox.sol-73-        address submissionRefundAddress,
+./token-distribution/contracts/tests/arbitrum/IInbox.sol-74-        address valueRefundAddress,
+./token-distribution/contracts/tests/arbitrum/IInbox.sol-75-        uint256 maxGas,
+./token-distribution/contracts/tests/arbitrum/IInbox.sol-76-        uint256 gasPriceBid,
+./token-distribution/contracts/tests/arbitrum/IInbox.sol-77-        bytes calldata data
+./token-distribution/contracts/tests/arbitrum/IInbox.sol:78:    ) external payable returns (uint256);
+--
+./token-distribution/contracts/tests/BridgeMock.sol-31-     */
+./token-distribution/contracts/tests/BridgeMock.sol-32-    function deliverMessageToInbox(
+./token-distribution/contracts/tests/BridgeMock.sol-33-        uint8 _kind,
+./token-distribution/contracts/tests/BridgeMock.sol-34-        address _sender,
+./token-distribution/contracts/tests/BridgeMock.sol-35-        bytes32 _messageDataHash
+./token-distribution/contracts/tests/BridgeMock.sol:36:    ) external payable override returns (uint256) {
+--
+./token-distribution/contracts/tests/BridgeMock.sol-51-     */
+./token-distribution/contracts/tests/BridgeMock.sol-52-    function executeCall(
+./token-distribution/contracts/tests/BridgeMock.sol-53-        address _destAddr,
+./token-distribution/contracts/tests/BridgeMock.sol-54-        uint256 _amount,
+./token-distribution/contracts/tests/BridgeMock.sol-55-        bytes calldata _data
+./token-distribution/contracts/tests/BridgeMock.sol:56:    ) external override returns (bool, bytes memory) {
+--
+./token-distribution/contracts/tests/InboxMock.sol-49-        uint256,
+./token-distribution/contracts/tests/InboxMock.sol-50-        uint256,
+./token-distribution/contracts/tests/InboxMock.sol-51-        address,
+./token-distribution/contracts/tests/InboxMock.sol-52-        uint256,
+./token-distribution/contracts/tests/InboxMock.sol-53-        bytes calldata
+--
+./token-distribution/contracts/tests/InboxMock.sol-62-        uint256,
+./token-distribution/contracts/tests/InboxMock.sol-63-        uint256,
+./token-distribution/contracts/tests/InboxMock.sol-64-        address,
+./token-distribution/contracts/tests/InboxMock.sol-65-        uint256,
+./token-distribution/contracts/tests/InboxMock.sol-66-        bytes calldata
+--
+./token-distribution/contracts/tests/InboxMock.sol-75-        uint256,
+./token-distribution/contracts/tests/InboxMock.sol-76-        uint256,
+./token-distribution/contracts/tests/InboxMock.sol-77-        uint256,
+./token-distribution/contracts/tests/InboxMock.sol-78-        address,
+./token-distribution/contracts/tests/InboxMock.sol-79-        bytes calldata
+./token-distribution/contracts/tests/InboxMock.sol:80:    ) external payable override returns (uint256) {
+--
+./token-distribution/contracts/tests/InboxMock.sol-87-    function sendL1FundedContractTransaction(
+./token-distribution/contracts/tests/InboxMock.sol-88-        uint256,
+./token-distribution/contracts/tests/InboxMock.sol-89-        uint256,
+./token-distribution/contracts/tests/InboxMock.sol-90-        address,
+./token-distribution/contracts/tests/InboxMock.sol-91-        bytes calldata
+./token-distribution/contracts/tests/InboxMock.sol:92:    ) external payable override returns (uint256) {
+--
+./token-distribution/contracts/tests/InboxMock.sol-112-        address _submissionRefundAddress,
+./token-distribution/contracts/tests/InboxMock.sol-113-        address _valueRefundAddress,
+./token-distribution/contracts/tests/InboxMock.sol-114-        uint256 _maxGas,
+./token-distribution/contracts/tests/InboxMock.sol-115-        uint256 _gasPriceBid,
+./token-distribution/contracts/tests/InboxMock.sol-116-        bytes calldata _data
+./token-distribution/contracts/tests/InboxMock.sol:117:    ) external payable override returns (uint256) {
+--
+./token-distribution/contracts/tests/L1TokenGatewayMock.sol-59-        address _to,
+./token-distribution/contracts/tests/L1TokenGatewayMock.sol-60-        uint256 _amount,
+./token-distribution/contracts/tests/L1TokenGatewayMock.sol-61-        uint256 _maxGas,
+./token-distribution/contracts/tests/L1TokenGatewayMock.sol-62-        uint256 _gasPriceBid,
+./token-distribution/contracts/tests/L1TokenGatewayMock.sol-63-        bytes calldata _data
+./token-distribution/contracts/tests/L1TokenGatewayMock.sol:64:    ) external payable returns (bytes memory) {
+--
+./token-distribution/contracts/tests/L1TokenGatewayMock.sol-112-        address _l1Token,
+./token-distribution/contracts/tests/L1TokenGatewayMock.sol-113-        address _from,
+./token-distribution/contracts/tests/L1TokenGatewayMock.sol-114-        address _to,
+./token-distribution/contracts/tests/L1TokenGatewayMock.sol-115-        uint256 _amount,
+./token-distribution/contracts/tests/L1TokenGatewayMock.sol-116-        bytes calldata _data
+./token-distribution/contracts/tests/L1TokenGatewayMock.sol:117:    ) external payable {}
+--
+./token-distribution/contracts/tests/L1TokenGatewayMock.sol-131-        address _l1Token,
+./token-distribution/contracts/tests/L1TokenGatewayMock.sol-132-        address _from,
+./token-distribution/contracts/tests/L1TokenGatewayMock.sol-133-        address _to,
+./token-distribution/contracts/tests/L1TokenGatewayMock.sol-134-        uint256 _amount,
+./token-distribution/contracts/tests/L1TokenGatewayMock.sol-135-        bytes memory _data
+--
+./token-distribution/contracts/tests/L2TokenGatewayMock.sol-62-        address _to,
+./token-distribution/contracts/tests/L2TokenGatewayMock.sol-63-        uint256 _amount,
+./token-distribution/contracts/tests/L2TokenGatewayMock.sol-64-        uint256,
+./token-distribution/contracts/tests/L2TokenGatewayMock.sol-65-        uint256,
+./token-distribution/contracts/tests/L2TokenGatewayMock.sol-66-        bytes calldata _data
+./token-distribution/contracts/tests/L2TokenGatewayMock.sol:67:    ) external payable returns (bytes memory) {
+--
+./token-distribution/contracts/tests/L2TokenGatewayMock.sol-108-        address _l1Token,
+./token-distribution/contracts/tests/L2TokenGatewayMock.sol-109-        address _from,
+./token-distribution/contracts/tests/L2TokenGatewayMock.sol-110-        address _to,
+./token-distribution/contracts/tests/L2TokenGatewayMock.sol-111-        uint256 _amount,
+./token-distribution/contracts/tests/L2TokenGatewayMock.sol-112-        bytes calldata _data
+./token-distribution/contracts/tests/L2TokenGatewayMock.sol:113:    ) external payable {
+--
+./token-distribution/contracts/tests/L2TokenGatewayMock.sol-149-        address _l1Token,
+./token-distribution/contracts/tests/L2TokenGatewayMock.sol-150-        address _from,
+./token-distribution/contracts/tests/L2TokenGatewayMock.sol-151-        address _to,
+./token-distribution/contracts/tests/L2TokenGatewayMock.sol-152-        uint256 _amount,
+./token-distribution/contracts/tests/L2TokenGatewayMock.sol-153-        bytes memory _data

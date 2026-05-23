@@ -1,0 +1,854 @@
+{
+  "meta": {
+    "repo": "/mnt/c/Users/jromb/OneDrive/Documents/Pashov Audit BB/targets/thegraph/contracts/packages",
+    "src_dir": ".",
+    "generated_at": "2026-05-23T14:59:45.123778+00:00",
+    "git_head": "41404393",
+    "git_branch": "main",
+    "total_commits": 2708,
+    "total_source_files": 236,
+    "analysis_time_ms": 32884
+  },
+  "repo_shape": {
+    "classification": "squashed_import",
+    "total_commits": 2708,
+    "source_touching_commits": 0,
+    "bulk_import_sha": null,
+    "date_spread_days": 2715,
+    "first_commit_date": "2018-12-10",
+    "last_commit_date": "2026-05-17",
+    "signals": [
+      "Only 1 commit touches source files",
+      "Date spread: 2715 days",
+      "0 commits touch source files out of 2708 total"
+    ]
+  },
+  "fix_candidates": [
+    {
+      "sha": "22042cd5",
+      "full_sha": "22042cd53e1d58c1aa7f0c6eec309c5e9c8c783a",
+      "date": "2026-05-10",
+      "author": "Rembrandt Kuipers",
+      "subject": "docs(audit): add Trust Security PR1334 v05 fix-review report",
+      "score": 8,
+      "reasons": [
+        "explicit security language"
+      ],
+      "source_files_touched": [],
+      "test_changed": false,
+      "lines_changed": 0
+    },
+    {
+      "sha": "675d3971",
+      "full_sha": "675d39716add4192e0e65ecbd92c5a27f050d26a",
+      "date": "2026-05-06",
+      "author": "Rembrandt Kuipers",
+      "subject": "docs(audit): add Trust Security PR1331 v04 fix-review report",
+      "score": 8,
+      "reasons": [
+        "explicit security language"
+      ],
+      "source_files_touched": [],
+      "test_changed": false,
+      "lines_changed": 0
+    },
+    {
+      "sha": "7911e1de",
+      "full_sha": "7911e1de919bb7494d73be07ddf3225c427062d1",
+      "date": "2026-05-05",
+      "author": "Rembrandt Kuipers",
+      "subject": "docs(audits): incorporate Trust Security PR1325 v03 fix-review",
+      "score": 8,
+      "reasons": [
+        "explicit security language"
+      ],
+      "source_files_touched": [],
+      "test_changed": false,
+      "lines_changed": 0
+    },
+    {
+      "sha": "fc8e1412",
+      "full_sha": "fc8e141240ae3c80173694c82198599c4187510f",
+      "date": "2026-05-05",
+      "author": "Rembrandt Kuipers",
+      "subject": "feat(RAM): add emergency role control and eligibility oracle escape hatch",
+      "score": 8,
+      "reasons": [
+        "urgent/critical fix",
+        "involves oracle/pricing"
+      ],
+      "source_files_touched": [],
+      "test_changed": false,
+      "lines_changed": 0
+    },
+    {
+      "sha": "9d16819a",
+      "full_sha": "9d16819a7cd998ce2efa2683d1e44c0ecc9c18b5",
+      "date": "2026-05-05",
+      "author": "Rembrandt Kuipers",
+      "subject": "fix: compiler stack overflow",
+      "score": 8,
+      "reasons": [
+        "explicit security language"
+      ],
+      "source_files_touched": [],
+      "test_changed": false,
+      "lines_changed": 0
+    },
+    {
+      "sha": "a93ee928",
+      "full_sha": "a93ee9285a5cce65d6ad81565fef39893e9fcdff",
+      "date": "2026-05-05",
+      "author": "Rembrandt Kuipers",
+      "subject": "fix(collector): reject agreements with overflow-prone token/duration terms",
+      "score": 8,
+      "reasons": [
+        "explicit security language"
+      ],
+      "source_files_touched": [],
+      "test_changed": false,
+      "lines_changed": 0
+    },
+    {
+      "sha": "8ca9cc1e",
+      "full_sha": "8ca9cc1e128bcefbd5fd67a8281ba43b317ffdf8",
+      "date": "2026-05-05",
+      "author": "Rembrandt Kuipers",
+      "subject": "fix(rewards): reorder subtraction in _updateSubgraphRewards to avoid underflow",
+      "score": 8,
+      "reasons": [
+        "explicit security language"
+      ],
+      "source_files_touched": [],
+      "test_changed": true,
+      "lines_changed": 0
+    },
+    {
+      "sha": "81c4dab8",
+      "full_sha": "81c4dab82f664c512bb560f0b214bd306488ffc4",
+      "date": "2026-03-09",
+      "author": "Miguel de Elias",
+      "subject": "fix: security advisory revocable vesting contracts linting errors",
+      "score": 8,
+      "reasons": [
+        "explicit security language"
+      ],
+      "source_files_touched": [],
+      "test_changed": true,
+      "lines_changed": 0
+    },
+    {
+      "sha": "35545690",
+      "full_sha": "35545690dbd701ce7cf15331cf5d8eeb76d0107e",
+      "date": "2026-02-26",
+      "author": "Rembrandt Kuipers",
+      "subject": "docs: add Trust Security audit report for issuance (PR #1279)",
+      "score": 8,
+      "reasons": [
+        "explicit security language"
+      ],
+      "source_files_touched": [],
+      "test_changed": false,
+      "lines_changed": 0
+    },
+    {
+      "sha": "32c6809b",
+      "full_sha": "32c6809b31d31be11cdcc32c9b69134bb5711ef7",
+      "date": "2025-12-30",
+      "author": "Rembrandt Kuipers",
+      "subject": "fix: replace legacy ReentrancyGuardTransientUpgradeable with non-upgradeable version",
+      "score": 8,
+      "reasons": [
+        "explicit security language"
+      ],
+      "source_files_touched": [],
+      "test_changed": false,
+      "lines_changed": 0
+    }
+  ],
+  "dangerous_area_changes": {},
+  "late_changes": {
+    "window_days": 30,
+    "cutoff_date": "2026-04-17",
+    "latest_commit_date": "2026-05-17",
+    "late_commits": [],
+    "source_without_test_count": 0,
+    "total_late_source_commits": 0
+  },
+  "forked_deps": {
+    "detected_libs": [],
+    "removed_submodules": []
+  },
+  "tech_debt": {
+    "total_count": 82,
+    "items": [
+      {
+        "file": "contracts/contracts/bancor/BancorFormula.sol",
+        "line": 5,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": "Not Committed Yet",
+        "blame_date": "2026-05-23"
+      },
+      {
+        "file": "contracts/contracts/base/Multicall.sol",
+        "line": 6,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": "Not Committed Yet",
+        "blame_date": "2026-05-23"
+      },
+      {
+        "file": "contracts/contracts/curation/Curation.sol",
+        "line": 6,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": "Not Committed Yet",
+        "blame_date": "2026-05-23"
+      },
+      {
+        "file": "contracts/contracts/curation/CurationStorage.sol",
+        "line": 6,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": "Not Committed Yet",
+        "blame_date": "2026-05-23"
+      },
+      {
+        "file": "contracts/contracts/discovery/GNS.sol",
+        "line": 6,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": "Not Committed Yet",
+        "blame_date": "2026-05-23"
+      },
+      {
+        "file": "contracts/contracts/discovery/GNSStorage.sol",
+        "line": 7,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": "Not Committed Yet",
+        "blame_date": "2026-05-23"
+      },
+      {
+        "file": "contracts/contracts/discovery/L1GNSStorage.sol",
+        "line": 3,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": "Not Committed Yet",
+        "blame_date": "2026-05-23"
+      },
+      {
+        "file": "contracts/contracts/discovery/ServiceRegistryStorage.sol",
+        "line": 3,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": "Not Committed Yet",
+        "blame_date": "2026-05-23"
+      },
+      {
+        "file": "contracts/contracts/discovery/SubgraphNFT.sol",
+        "line": 5,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": "Not Committed Yet",
+        "blame_date": "2026-05-23"
+      },
+      {
+        "file": "contracts/contracts/discovery/erc1056/EthereumDIDRegistry.sol",
+        "line": 15,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": "Not Committed Yet",
+        "blame_date": "2026-05-23"
+      },
+      {
+        "file": "contracts/contracts/disputes/DisputeManager.sol",
+        "line": 6,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": "Not Committed Yet",
+        "blame_date": "2026-05-23"
+      },
+      {
+        "file": "contracts/contracts/disputes/DisputeManagerStorage.sol",
+        "line": 3,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": "Not Committed Yet",
+        "blame_date": "2026-05-23"
+      },
+      {
+        "file": "contracts/contracts/epochs/EpochManager.sol",
+        "line": 5,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": "Not Committed Yet",
+        "blame_date": "2026-05-23"
+      },
+      {
+        "file": "contracts/contracts/gateway/L1GraphTokenGateway.sol",
+        "line": 6,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": "Not Committed Yet",
+        "blame_date": "2026-05-23"
+      },
+      {
+        "file": "contracts/contracts/governance/Controller.sol",
+        "line": 5,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": "Not Committed Yet",
+        "blame_date": "2026-05-23"
+      },
+      {
+        "file": "contracts/contracts/governance/Managed.sol",
+        "line": 5,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": "Not Committed Yet",
+        "blame_date": "2026-05-23"
+      },
+      {
+        "file": "contracts/contracts/governance/Pausable.sol",
+        "line": 5,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": "Not Committed Yet",
+        "blame_date": "2026-05-23"
+      },
+      {
+        "file": "contracts/contracts/l2/curation/L2Curation.sol",
+        "line": 6,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": "Not Committed Yet",
+        "blame_date": "2026-05-23"
+      },
+      {
+        "file": "contracts/contracts/l2/discovery/L2GNS.sol",
+        "line": 6,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": "Not Committed Yet",
+        "blame_date": "2026-05-23"
+      },
+      {
+        "file": "contracts/contracts/l2/discovery/L2GNSStorage.sol",
+        "line": 3,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": "Not Committed Yet",
+        "blame_date": "2026-05-23"
+      },
+      {
+        "file": "contracts/contracts/l2/gateway/L2GraphTokenGateway.sol",
+        "line": 6,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "contracts/contracts/l2/staking/L2Staking.sol",
+        "line": 6,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "contracts/contracts/l2/token/GraphTokenUpgradeable.sol",
+        "line": 5,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "contracts/contracts/l2/token/L2GraphToken.sol",
+        "line": 5,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "contracts/contracts/libraries/Base58Encoder.sol",
+        "line": 5,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "contracts/contracts/libraries/HexStrings.sol",
+        "line": 5,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "contracts/contracts/payments/AllocationExchange.sol",
+        "line": 6,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "contracts/contracts/rewards/RewardsManagerStorage.sol",
+        "line": 5,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "contracts/contracts/rewards/SubgraphAvailabilityManager.sol",
+        "line": 5,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "contracts/contracts/staking/L1Staking.sol",
+        "line": 6,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "contracts/contracts/staking/L1StakingStorage.sol",
+        "line": 3,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "contracts/contracts/staking/Staking.sol",
+        "line": 6,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "contracts/contracts/staking/StakingExtension.sol",
+        "line": 6,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "contracts/contracts/staking/StakingStorage.sol",
+        "line": 6,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "contracts/contracts/staking/libs/LibFixedMath.sol",
+        "line": 23,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "contracts/contracts/staking/libs/MathUtils.sol",
+        "line": 5,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "contracts/contracts/token/GraphToken.sol",
+        "line": 5,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "contracts/contracts/upgrades/GraphProxy.sol",
+        "line": 5,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "horizon/contracts/data-service/libraries/ProvisionTracker.sol",
+        "line": 4,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "horizon/contracts/libraries/LinkedList.sol",
+        "line": 5,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "horizon/contracts/libraries/PPMMath.sol",
+        "line": 4,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "horizon/contracts/libraries/UintRange.sol",
+        "line": 4,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "horizon/contracts/payments/GraphPayments.sol",
+        "line": 4,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "horizon/contracts/payments/collectors/GraphTallyCollector.sol",
+        "line": 4,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "horizon/contracts/staking/HorizonStaking.sol",
+        "line": 3,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "horizon/contracts/staking/HorizonStakingBase.sol",
+        "line": 3,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "horizon/contracts/staking/HorizonStakingStorage.sol",
+        "line": 5,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "horizon/contracts/utilities/Authorizable.sol",
+        "line": 4,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "interfaces/contracts/contracts/arbitrum/IBridge.sol",
+        "line": 28,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "interfaces/contracts/contracts/arbitrum/IOutbox.sol",
+        "line": 28,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "interfaces/contracts/contracts/l2/gateway/IL2GraphTokenGateway.sol",
+        "line": 5,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "interfaces/contracts/contracts/l2/staking/IL2StakingBase.sol",
+        "line": 5,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "interfaces/contracts/contracts/l2/token/IL2GraphToken.sol",
+        "line": 4,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "interfaces/contracts/contracts/staking/IL1StakingBase.sol",
+        "line": 6,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "interfaces/contracts/contracts/staking/IStakingBase.sol",
+        "line": 6,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "interfaces/contracts/contracts/staking/IStakingExtension.sol",
+        "line": 6,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "interfaces/contracts/data-service/IDataService.sol",
+        "line": 4,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "interfaces/contracts/data-service/IDataServiceFees.sol",
+        "line": 4,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "interfaces/contracts/horizon/IAuthorizable.sol",
+        "line": 4,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "interfaces/contracts/horizon/internal/IHorizonStakingBase.sol",
+        "line": 5,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "interfaces/contracts/horizon/internal/IHorizonStakingMain.sol",
+        "line": 5,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "interfaces/contracts/token-distribution/IGraphTokenLockWallet.sol",
+        "line": 4,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "interfaces/contracts/toolshed/internal/IProvisionManager.sol",
+        "line": 6,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "subgraph-service/contracts/DisputeManager.sol",
+        "line": 4,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "subgraph-service/contracts/libraries/Allocation.sol",
+        "line": 4,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "subgraph-service/contracts/libraries/Attestation.sol",
+        "line": 4,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "subgraph-service/contracts/utilities/AttestationManager.sol",
+        "line": 4,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "subgraph-service/contracts/utilities/Directory.sol",
+        "line": 4,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "token-distribution/contracts/GraphTokenDistributor.sol",
+        "line": 5,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "token-distribution/contracts/GraphTokenLock.sol",
+        "line": 5,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "token-distribution/contracts/GraphTokenLockManager.sol",
+        "line": 6,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "token-distribution/contracts/GraphTokenLockSimple.sol",
+        "line": 5,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "token-distribution/contracts/GraphTokenLockWallet.sol",
+        "line": 6,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "token-distribution/contracts/IGraphTokenLock.sol",
+        "line": 6,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "token-distribution/contracts/IGraphTokenLockManager.sol",
+        "line": 6,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "token-distribution/contracts/L1GraphTokenLockTransferTool.sol",
+        "line": 6,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "token-distribution/contracts/L2GraphTokenLockManager.sol",
+        "line": 6,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "token-distribution/contracts/L2GraphTokenLockTransferTool.sol",
+        "line": 6,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "token-distribution/contracts/L2GraphTokenLockWallet.sol",
+        "line": 6,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "token-distribution/contracts/MathUtils.sol",
+        "line": 5,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "token-distribution/contracts/MinimalProxyFactory.sol",
+        "line": 5,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      },
+      {
+        "file": "token-distribution/contracts/Ownable.sol",
+        "line": 5,
+        "type": "TODO",
+        "text": "Re-enable and fix issues when publishing a new version",
+        "blame_author": null,
+        "blame_date": null
+      }
+    ],
+    "files_with_debt": 82,
+    "capped": true
+  },
+  "dev_patterns": {
+    "test_co_change_rate": 0.0,
+    "fix_without_test_rate": 0.8,
+    "avg_commit_size": 0.0,
+    "avg_commit_size_note": null,
+    "single_developer_pct": 0.0,
+    "top_contributor": "unknown",
+    "contributor_breakdown": []
+  }
+}

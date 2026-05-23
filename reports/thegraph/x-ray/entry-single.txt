@@ -1,0 +1,329 @@
+./contracts/contracts/base/Multicall.sol:21:    function multicall(bytes[] calldata data) external override returns (bytes[] memory results) {
+./contracts/contracts/curation/Curation.sol:115:    function setDefaultReserveRatio(uint32 _defaultReserveRatio) external override onlyGovernor {
+./contracts/contracts/curation/Curation.sol:123:    function setMinimumCurationDeposit(uint256 _minimumCurationDeposit) external override onlyGovernor {
+./contracts/contracts/curation/Curation.sol:131:    function setCurationTaxPercentage(uint32 _percentage) external override onlyGovernor {
+./contracts/contracts/curation/Curation.sol:139:    function setCurationTokenMaster(address _curationTokenMaster) external override onlyGovernor {
+./contracts/contracts/curation/Curation.sol:150:    function collect(bytes32 _subgraphDeploymentID, uint256 _tokens) external override {
+./contracts/contracts/curation/GraphCurationToken.sol:27:    function initialize(address _owner) external initializer {
+./contracts/contracts/curation/GraphCurationToken.sol:37:    function mint(address _to, uint256 _amount) public onlyGovernor {
+./contracts/contracts/curation/GraphCurationToken.sol:46:    function burnFrom(address _account, uint256 _amount) public onlyGovernor {
+./contracts/contracts/discovery/erc1056/EthereumDIDRegistry.sol:149:    function changeOwner(address identity, address newOwner) public {
+./contracts/contracts/discovery/erc1056/EthereumDIDRegistry.sol:161:    function changeOwnerSigned(address identity, uint8 sigV, bytes32 sigR, bytes32 sigS, address newOwner) public {
+./contracts/contracts/discovery/erc1056/EthereumDIDRegistry.sol:211:    function addDelegate(address identity, bytes32 delegateType, address delegate, uint256 validity) public {
+./contracts/contracts/discovery/erc1056/EthereumDIDRegistry.sol:276:    function revokeDelegate(address identity, bytes32 delegateType, address delegate) public {
+./contracts/contracts/discovery/erc1056/EthereumDIDRegistry.sol:339:    function setAttribute(address identity, bytes32 name, bytes memory value, uint256 validity) public {
+./contracts/contracts/discovery/erc1056/EthereumDIDRegistry.sol:401:    function revokeAttribute(address identity, bytes32 name, bytes memory value) public {
+./contracts/contracts/discovery/GNS.sol:200:    function initialize(address _controller, address _subgraphNFT) external onlyImpl initializer {
+./contracts/contracts/discovery/GNS.sol:211:    function approveAll() external override {
+./contracts/contracts/discovery/GNS.sol:220:    function setOwnerTaxPercentage(uint32 _ownerTaxPercentage) external override onlyGovernor {
+./contracts/contracts/discovery/GNS.sol:231:    function setSubgraphNFT(address _subgraphNFT) external onlyGovernor {
+./contracts/contracts/discovery/GNS.sol:239:    function setCounterpartGNSAddress(address _counterpart) external onlyGovernor {
+./contracts/contracts/discovery/GNS.sol:362:    function deprecateSubgraph(uint256 _subgraphID) external override notPaused onlySubgraphAuth(_subgraphID) {
+./contracts/contracts/discovery/GNS.sol:479:    function withdraw(uint256 _subgraphID) external override notPartialPaused {
+./contracts/contracts/discovery/GNS.sol:508:    function migrateLegacySubgraph(address _graphAccount, uint256 _subgraphNumber, bytes32 _subgraphMetadata) external {
+./contracts/contracts/discovery/ServiceRegistry.sol:48:    function initialize(address _controller) external onlyImpl {
+./contracts/contracts/discovery/ServiceRegistry.sol:55:    function register(string calldata _url, string calldata _geohash) external override {
+./contracts/contracts/discovery/ServiceRegistry.sol:62:    function registerFor(address _indexer, string calldata _url, string calldata _geohash) external override {
+./contracts/contracts/discovery/ServiceRegistry.sol:84:    function unregister() external override {
+./contracts/contracts/discovery/ServiceRegistry.sol:91:    function unregisterFor(address _indexer) external override {
+./contracts/contracts/discovery/SubgraphNFT.sol:74:    function setMinter(address _minter) external override onlyGovernor {
+./contracts/contracts/discovery/SubgraphNFT.sol:91:    function setTokenDescriptor(address _tokenDescriptor) external override onlyGovernor {
+./contracts/contracts/discovery/SubgraphNFT.sol:111:    function setBaseURI(string memory _baseURI) external override onlyGovernor {
+./contracts/contracts/discovery/SubgraphNFT.sol:120:    function mint(address _to, uint256 _tokenId) external override onlyMinter {
+./contracts/contracts/discovery/SubgraphNFT.sol:127:    function burn(uint256 _tokenId) external override onlyMinter {
+./contracts/contracts/discovery/SubgraphNFT.sol:134:    function setSubgraphMetadata(uint256 _tokenId, bytes32 _subgraphMetadata) external override onlyMinter {
+./contracts/contracts/disputes/DisputeManager.sol:251:    function setArbitrator(address _arbitrator) external override onlyGovernor {
+./contracts/contracts/disputes/DisputeManager.sol:268:    function setMinimumDeposit(uint256 _minimumDeposit) external override onlyGovernor {
+./contracts/contracts/disputes/DisputeManager.sol:285:    function setFishermanRewardPercentage(uint32 _percentage) external override onlyGovernor {
+./contracts/contracts/disputes/DisputeManager.sol:303:    function setSlashingPercentage(uint32 _qryPercentage, uint32 _idxPercentage) external override onlyGovernor {
+./contracts/contracts/disputes/DisputeManager.sol:388:    function createQueryDispute(bytes calldata _attestationData, uint256 _deposit) external override returns (bytes32) {
+./contracts/contracts/disputes/DisputeManager.sol:499:    function createIndexingDispute(address _allocationID, uint256 _deposit) external override returns (bytes32) {
+./contracts/contracts/disputes/DisputeManager.sol:554:    function acceptDispute(bytes32 _disputeID) external override onlyArbitrator onlyPendingDispute(_disputeID) {
+./contracts/contracts/disputes/DisputeManager.sol:576:    function rejectDispute(bytes32 _disputeID) public override onlyArbitrator onlyPendingDispute(_disputeID) {
+./contracts/contracts/disputes/DisputeManager.sol:597:    function drawDispute(bytes32 _disputeID) external override onlyArbitrator onlyPendingDispute(_disputeID) {
+./contracts/contracts/epochs/EpochManager.sol:45:    function initialize(address _controller, uint256 _epochLength) external onlyImpl {
+./contracts/contracts/epochs/EpochManager.sol:62:    function setEpochLength(uint256 _epochLength) external override onlyGovernor {
+./contracts/contracts/epochs/EpochManager.sol:76:    function runEpoch() external override {
+./contracts/contracts/gateway/BridgeEscrow.sol:22:    function initialize(address _controller) external onlyImpl initializer {
+./contracts/contracts/gateway/BridgeEscrow.sol:30:    function approveAll(address _spender) external onlyGovernor {
+./contracts/contracts/gateway/BridgeEscrow.sol:38:    function revokeAll(address _spender) external onlyGovernor {
+./contracts/contracts/gateway/GraphTokenGateway.sol:31:    function setPauseGuardian(address _newPauseGuardian) external onlyGovernor {
+./contracts/contracts/gateway/GraphTokenGateway.sol:40:    function setPaused(bool _newPaused) external onlyGovernorOrGuardian {
+./contracts/contracts/gateway/L1GraphTokenGateway.sol:175:    function initialize(address _controller) external onlyImpl initializer {
+./contracts/contracts/gateway/L1GraphTokenGateway.sol:185:    function setArbitrumAddresses(address _inbox, address _l1Router) external onlyGovernor {
+./contracts/contracts/gateway/L1GraphTokenGateway.sol:200:    function setL2TokenAddress(address _l2GRT) external onlyGovernor {
+./contracts/contracts/gateway/L1GraphTokenGateway.sol:210:    function setL2CounterpartAddress(address _l2Counterpart) external onlyGovernor {
+./contracts/contracts/gateway/L1GraphTokenGateway.sol:220:    function setEscrowAddress(address _escrow) external onlyGovernor {
+./contracts/contracts/gateway/L1GraphTokenGateway.sol:232:    function addToCallhookAllowlist(address _newAllowlisted) external onlyGovernor {
+./contracts/contracts/gateway/L1GraphTokenGateway.sol:246:    function removeFromCallhookAllowlist(address _notAllowlisted) external onlyGovernor {
+./contracts/contracts/gateway/L1GraphTokenGateway.sol:262:    function updateL2MintAllowance(uint256 _l2IssuancePerBlock, uint256 _updateBlockNum) external onlyGovernor {
+./contracts/contracts/governance/Controller.sol:62:    function setContractProxy(bytes32 _id, address _contractAddress) external override onlyGovernor {
+./contracts/contracts/governance/Controller.sol:71:    function unsetContractProxy(bytes32 _id) external override onlyGovernor {
+./contracts/contracts/governance/Controller.sol:86:    function updateController(bytes32 _id, address _controller) external override onlyGovernor {
+./contracts/contracts/governance/Controller.sol:98:    function setPartialPaused(bool _toPartialPause) external override onlyGovernorOrGuardian {
+./contracts/contracts/governance/Controller.sol:106:    function setPaused(bool _toPause) external override onlyGovernorOrGuardian {
+./contracts/contracts/governance/Controller.sol:113:    function setPauseGuardian(address _newPauseGuardian) external override onlyGovernor {
+./contracts/contracts/governance/Governed.sol:61:    function transferOwnership(address _newGovernor) external onlyGovernor {
+./contracts/contracts/governance/Governed.sol:74:    function acceptOwnership() external {
+./contracts/contracts/governance/Managed.sol:156:    function setController(address _controller) external override onlyController {
+./contracts/contracts/governance/Managed.sol:254:    function syncAllContracts() external override {
+./contracts/contracts/l2/curation/L2Curation.sol:137:    function setMinimumCurationDeposit(uint256 _minimumCurationDeposit) external override onlyGovernor {
+./contracts/contracts/l2/curation/L2Curation.sol:145:    function setCurationTaxPercentage(uint32 _percentage) external override onlyGovernor {
+./contracts/contracts/l2/curation/L2Curation.sol:153:    function setCurationTokenMaster(address _curationTokenMaster) external override onlyGovernor {
+./contracts/contracts/l2/curation/L2Curation.sol:161:    function setSubgraphService(address _subgraphService) external override onlyGovernor {
+./contracts/contracts/l2/curation/L2Curation.sol:173:    function collect(bytes32 _subgraphDeploymentID, uint256 _tokens) external override {
+./contracts/contracts/l2/gateway/L2GraphTokenGateway.sol:115:    function initialize(address _controller) external onlyImpl initializer {
+./contracts/contracts/l2/gateway/L2GraphTokenGateway.sol:125:    function setL2Router(address _l2Router) external onlyGovernor {
+./contracts/contracts/l2/gateway/L2GraphTokenGateway.sol:135:    function setL1TokenAddress(address _l1GRT) external onlyGovernor {
+./contracts/contracts/l2/gateway/L2GraphTokenGateway.sol:145:    function setL1CounterpartAddress(address _l1Counterpart) external onlyGovernor {
+./contracts/contracts/l2/token/GraphTokenUpgradeable.sol:119:    function addMinter(address _account) external onlyGovernor {
+./contracts/contracts/l2/token/GraphTokenUpgradeable.sol:128:    function removeMinter(address _account) external onlyGovernor {
+./contracts/contracts/l2/token/GraphTokenUpgradeable.sol:136:    function renounceMinter() external {
+./contracts/contracts/l2/token/GraphTokenUpgradeable.sol:146:    function mint(address _to, uint256 _amount) external onlyMinter {
+./contracts/contracts/l2/token/L2GraphToken.sol:65:    function initialize(address _owner) external onlyImpl initializer {
+./contracts/contracts/l2/token/L2GraphToken.sol:76:    function setGateway(address _gw) external onlyGovernor {
+./contracts/contracts/l2/token/L2GraphToken.sol:86:    function setL1Address(address _addr) external onlyGovernor {
+./contracts/contracts/l2/token/L2GraphToken.sol:96:    function bridgeMint(address _account, uint256 _amount) external override onlyGateway {
+./contracts/contracts/l2/token/L2GraphToken.sol:105:    function bridgeBurn(address _account, uint256 _amount) external override onlyGateway {
+./contracts/contracts/payments/AllocationExchange.sol:104:    function approveAll() external {
+./contracts/contracts/payments/AllocationExchange.sol:114:    function withdraw(address _to, uint256 _amount) external onlyGovernor {
+./contracts/contracts/payments/AllocationExchange.sol:127:    function setAuthority(address _authority, bool _authorized) external onlyGovernor {
+./contracts/contracts/payments/AllocationExchange.sol:153:    function redeem(AllocationVoucher memory _voucher) external {
+./contracts/contracts/payments/AllocationExchange.sol:162:    function redeemMany(AllocationVoucher[] memory _vouchers) external {
+./contracts/contracts/rewards/RewardsManager.sol:72:    function initialize(address _controller) external onlyImpl {
+./contracts/contracts/rewards/RewardsManager.sol:102:    function setIssuancePerBlock(uint256 _issuancePerBlock) external override onlyGovernor {
+./contracts/contracts/rewards/RewardsManager.sol:122:    function setSubgraphAvailabilityOracle(address _subgraphAvailabilityOracle) external override onlyGovernor {
+./contracts/contracts/rewards/RewardsManager.sol:150:    function setMinimumSubgraphSignal(uint256 _minimumSubgraphSignal) external override {
+./contracts/contracts/rewards/RewardsManager.sol:163:    function setSubgraphService(address _subgraphService) external override onlyGovernor {
+./contracts/contracts/rewards/RewardsManager.sol:176:    function setIssuanceAllocator(IIssuanceAllocationDistribution newIssuanceAllocator) external override onlyGovernor {
+./contracts/contracts/rewards/RewardsManager.sol:208:    function beforeIssuanceAllocationChange() external override {
+./contracts/contracts/rewards/RewardsManager.sol:218:    function setProviderEligibilityOracle(IProviderEligibility oracle) external override onlyGovernor {
+./contracts/contracts/rewards/RewardsManager.sol:245:    function setReclaimAddress(bytes32 reason, address newAddress) external override onlyGovernor {
+./contracts/contracts/rewards/RewardsManager.sol:260:    function setDefaultReclaimAddress(address newAddress) external override onlyGovernor {
+./contracts/contracts/rewards/RewardsManager.sol:270:    function setRevertOnIneligible(bool _revertOnIneligible) external override onlyGovernor {
+./contracts/contracts/rewards/RewardsManager.sol:283:    function setDenied(bytes32 subgraphDeploymentId, bool deny) external override onlySubgraphAvailabilityOracle {
+./contracts/contracts/rewards/RewardsManager.sol:497:    function updateAccRewardsPerSignal() public override returns (uint256) {
+./contracts/contracts/rewards/RewardsManager.sol:818:    function takeRewards(address _allocationID) external override returns (uint256) {
+./contracts/contracts/rewards/RewardsManager.sol:841:    function reclaimRewards(bytes32 reason, address allocationID) external override returns (uint256) {
+./contracts/contracts/rewards/SubgraphAvailabilityManager.sol:134:    function setVoteTimeLimit(uint256 _voteTimeLimit) external onlyGovernor {
+./contracts/contracts/rewards/SubgraphAvailabilityManager.sol:145:    function setOracle(uint256 _index, address _oracle) external onlyGovernor {
+./contracts/contracts/rewards/SubgraphAvailabilityManager.sol:163:    function vote(bytes32 _subgraphDeploymentID, bool _deny, uint256 _oracleIndex) external onlyOracle(_oracleIndex) {
+./contracts/contracts/staking/L1Staking.sol:135:    function unlockDelegationToTransferredIndexer(address _indexer) external override notPartialPaused {
+./contracts/contracts/staking/Staking.sol:141:    function setExtensionImpl(address _extensionImpl) external override onlyGovernor {
+./contracts/contracts/staking/Staking.sol:149:    function setCounterpartStakingAddress(address _counterpart) external override onlyGovernor {
+./contracts/contracts/staking/Staking.sol:157:    function setMinimumIndexerStake(uint256 _minimumIndexerStake) external override onlyGovernor {
+./contracts/contracts/staking/Staking.sol:164:    function setThawingPeriod(uint32 _thawingPeriod) external override onlyGovernor {
+./contracts/contracts/staking/Staking.sol:171:    function setCurationPercentage(uint32 _percentage) external override onlyGovernor {
+./contracts/contracts/staking/Staking.sol:178:    function setProtocolPercentage(uint32 _percentage) external override onlyGovernor {
+./contracts/contracts/staking/Staking.sol:185:    function setMaxAllocationEpochs(uint32 _maxAllocationEpochs) external override onlyGovernor {
+./contracts/contracts/staking/Staking.sol:204:    function setOperator(address _operator, bool _allowed) external override {
+./contracts/contracts/staking/Staking.sol:213:    function stake(uint256 _tokens) external override {
+./contracts/contracts/staking/Staking.sol:224:    function unstake(uint256 _tokens) external override notPartialPaused {
+./contracts/contracts/staking/Staking.sol:253:    function withdraw() external override notPaused {
+./contracts/contracts/staking/Staking.sol:260:    function setRewardsDestination(address _destination) external override {
+./contracts/contracts/staking/Staking.sol:298:    function closeAllocation(address _allocationID, bytes32 _poi) external override notPaused {
+./contracts/contracts/staking/Staking.sol:308:    function collect(uint256 _tokens, address _allocationID) external override {
+./contracts/contracts/staking/Staking.sol:479:    function stakeTo(address _indexer, uint256 _tokens) public override notPartialPaused {
+./contracts/contracts/staking/StakingExtension.sol:70:    function setDelegationTaxPercentage(uint32 _percentage) external override onlyGovernor {
+./contracts/contracts/staking/StakingExtension.sol:77:    function setDelegationRatio(uint32 _delegationRatio) external override onlyGovernor {
+./contracts/contracts/staking/StakingExtension.sol:84:    function setDelegationUnbondingPeriod(uint32 _delegationUnbondingPeriod) external override onlyGovernor {
+./contracts/contracts/staking/StakingExtension.sol:91:    function setSlasher(address _slasher, bool _allowed) external override onlyGovernor {
+./contracts/contracts/staking/StakingExtension.sol:100:    function delegate(address _indexer, uint256 _tokens) external override notPartialPaused returns (uint256) {
+./contracts/contracts/staking/StakingExtension.sol:113:    function undelegate(address _indexer, uint256 _shares) external override notPartialPaused returns (uint256) {
+./contracts/contracts/staking/StakingExtension.sol:120:    function withdrawDelegated(address _indexer, address _newIndexer) external override notPaused returns (uint256) {
+./contracts/contracts/tests/arbitrum/ArbSysMock.sol:29:    function sendTxToL1(address destination, bytes calldata calldataForL1) external returns (uint256) {
+./contracts/contracts/tests/arbitrum/BridgeMock.sol:67:    function setInbox(address _inbox, bool _enabled) external override {
+./contracts/contracts/tests/arbitrum/BridgeMock.sol:75:    function setOutbox(address _outbox, bool _enabled) external override {
+./contracts/contracts/tests/arbitrum/InboxMock.sol:28:    function sendL2Message(bytes calldata _messageData) external override returns (uint256) {
+./contracts/contracts/tests/arbitrum/InboxMock.sol:38:    function setBridge(address _bridge) external {
+./contracts/contracts/tests/arbitrum/InboxMock.sol:136:    function depositEth(uint256) external payable override returns (uint256) {
+./contracts/contracts/tests/arbitrum/OutboxMock.sol:43:    function setBridge(address _bridge) external {
+./contracts/contracts/tests/CallhookReceiverMock.sol:29:    function onTokenTransfer(address _from, uint256 _amount, bytes calldata _data) external override {
+./contracts/contracts/tests/ens/IENS.sol:28:    function setSubnodeRecord(bytes32 node, bytes32 label, address _owner, address resolver, uint64 ttl) external;
+./contracts/contracts/tests/ens/IPublicResolver.sol:26:    function setText(bytes32 node, string calldata key, string calldata value) external;
+./contracts/contracts/tests/ens/ITestRegistrar.sol:16:    function register(bytes32 label, address owner) external;
+./contracts/contracts/tests/L1GraphTokenLockTransferToolBadMock.sol:25:    function setL2WalletAddress(address l1Address, address l2Address) external {
+./contracts/contracts/tests/L1GraphTokenLockTransferToolBadMock.sol:34:    function pullETH(address l1Wallet, uint256 amount) external {
+./contracts/contracts/tests/L1GraphTokenLockTransferToolMock.sol:25:    function setL2WalletAddress(address l1Address, address l2Address) external {
+./contracts/contracts/tests/L1GraphTokenLockTransferToolMock.sol:34:    function pullETH(address l1Wallet, uint256 amount) external {
+./contracts/contracts/tests/LegacyGNSMock.sol:22:    function createLegacySubgraph(uint256 subgraphNumber, bytes32 subgraphDeploymentID) external {
+./contracts/contracts/tests/MockIssuanceAllocator.sol:25:    function callBeforeIssuanceAllocationChange(address target) external {
+./contracts/contracts/tests/MockRewardsEligibilityOracle.sol:39:    function setIndexerEligible(address indexer, bool eligibility) external {
+./contracts/contracts/tests/MockRewardsEligibilityOracle.sol:48:    function setDefaultResponse(bool newDefaultResponse) external {
+./contracts/contracts/tests/MockSubgraphService.sol:66:    function setSubgraphAllocatedTokens(bytes32 subgraphDeploymentId, uint256 tokens) external {
+./contracts/contracts/token/GraphToken.sol:146:    function addMinter(address _account) external onlyGovernor {
+./contracts/contracts/token/GraphToken.sol:154:    function removeMinter(address _account) external onlyGovernor {
+./contracts/contracts/token/GraphToken.sol:161:    function renounceMinter() external {
+./contracts/contracts/token/GraphToken.sol:170:    function mint(address _to, uint256 _amount) external onlyMinter {
+./contracts/contracts/upgrades/GraphProxy.sol:85:    function admin() external override ifAdminOrPendingImpl returns (address adminAddress) {
+./contracts/contracts/upgrades/GraphProxy.sol:97:    function implementation() external override ifAdminOrPendingImpl returns (address implementationAddress) {
+./contracts/contracts/upgrades/GraphProxy.sol:122:    function setAdmin(address _newAdmin) external override ifAdmin {
+./contracts/contracts/upgrades/GraphProxy.sol:131:    function upgradeTo(address _newImplementation) external override ifAdmin {
+./contracts/contracts/upgrades/GraphProxy.sol:138:    function acceptUpgrade() external override ifAdminOrPendingImpl {
+./contracts/contracts/upgrades/GraphProxy.sol:145:    function acceptUpgradeAndCall(bytes calldata data) external override ifAdminOrPendingImpl {
+./contracts/contracts/upgrades/GraphProxyAdmin.sol:74:    function changeProxyAdmin(IGraphProxy _proxy, address _newAdmin) external onlyGovernor {
+./contracts/contracts/upgrades/GraphProxyAdmin.sol:83:    function upgrade(IGraphProxy _proxy, address _implementation) external onlyGovernor {
+./contracts/contracts/upgrades/GraphProxyAdmin.sol:92:    function acceptProxy(GraphUpgradeable _implementation, IGraphProxy _proxy) external onlyGovernor {
+./contracts/contracts/upgrades/GraphUpgradeable.sol:55:    function acceptProxy(IGraphProxy _proxy) external onlyProxyAdmin(_proxy) {
+./contracts/contracts/upgrades/GraphUpgradeable.sol:66:    function acceptProxyAndCall(IGraphProxy _proxy, bytes calldata _data) external onlyProxyAdmin(_proxy) {
+./horizon/contracts/data-service/extensions/DataServiceFees.sol:30:    function releaseStake(uint256 numClaimsToRelease) external virtual override {
+./horizon/contracts/data-service/extensions/DataServicePausable.sol:37:    function pause() external override onlyPauseGuardian {
+./horizon/contracts/data-service/extensions/DataServicePausable.sol:42:    function unpause() external override onlyPauseGuardian {
+./horizon/contracts/data-service/extensions/DataServicePausableUpgradeable.sol:37:    function pause() external override onlyPauseGuardian {
+./horizon/contracts/data-service/extensions/DataServicePausableUpgradeable.sol:42:    function unpause() external override onlyPauseGuardian {
+./horizon/contracts/payments/collectors/GraphTallyCollector.sol:76:    function collect(IGraphPayments.PaymentTypes paymentType, bytes calldata data) external override returns (uint256) {
+./horizon/contracts/payments/collectors/RecurringCollector.sol:174:    function initialize(string memory eip712Name, string memory eip712Version) external initializer {
+./horizon/contracts/payments/collectors/RecurringCollector.sol:181:    function pause() external override onlyPauseGuardian {
+./horizon/contracts/payments/collectors/RecurringCollector.sol:186:    function unpause() external override onlyPauseGuardian {
+./horizon/contracts/payments/collectors/RecurringCollector.sol:196:    function setPauseGuardian(address _pauseGuardian, bool _allowed) external {
+./horizon/contracts/payments/collectors/RecurringCollector.sol:313:    function cancel(bytes16 agreementId, CancelAgreementBy by) external whenNotPaused {
+./horizon/contracts/payments/collectors/RecurringCollector.sol:340:    function update(RecurringCollectionAgreementUpdate calldata rcau, bytes calldata signature) external whenNotPaused {
+./horizon/contracts/payments/collectors/RecurringCollector.sol:551:    function cancel(bytes16 agreementId, bytes32 termsHash, uint16 options) external whenNotPaused {
+./horizon/contracts/payments/GraphPayments.sol:48:    function initialize() external initializer {
+./horizon/contracts/payments/PaymentsEscrow.sol:67:    function initialize() external initializer {
+./horizon/contracts/payments/PaymentsEscrow.sol:72:    function deposit(address collector, address receiver, uint256 tokens) external override notPaused {
+./horizon/contracts/payments/PaymentsEscrow.sol:77:    function depositTo(address payer, address collector, address receiver, uint256 tokens) external override notPaused {
+./horizon/contracts/payments/PaymentsEscrow.sol:82:    function thaw(address collector, address receiver, uint256 tokens) external override notPaused {
+./horizon/contracts/payments/PaymentsEscrow.sol:131:    function cancelThaw(address collector, address receiver) external override notPaused {
+./horizon/contracts/payments/PaymentsEscrow.sol:144:    function withdraw(address collector, address receiver) external override notPaused {
+./horizon/contracts/staking/HorizonStaking.sol:87:    function stake(uint256 tokens) external override notPaused {
+./horizon/contracts/staking/HorizonStaking.sol:92:    function stakeTo(address serviceProvider, uint256 tokens) external override notPaused {
+./horizon/contracts/staking/HorizonStaking.sol:107:    function unstake(uint256 tokens) external override notPaused {
+./horizon/contracts/staking/HorizonStaking.sol:112:    function withdraw() external override notPaused {
+./horizon/contracts/staking/HorizonStaking.sol:117:    function forceWithdraw(address serviceProvider) external override notPaused {
+./horizon/contracts/staking/HorizonStaking.sol:213:    function acceptProvisionParameters(address serviceProvider) external override notPaused {
+./horizon/contracts/staking/HorizonStaking.sol:321:    function delegate(address serviceProvider, uint256 tokens) external override notPaused {
+./horizon/contracts/staking/HorizonStaking.sol:328:    function undelegate(address serviceProvider, uint256 shares) external override notPaused {
+./horizon/contracts/staking/HorizonStaking.sol:454:    function setOperatorLocked(address verifier, address operator, bool allowed) external override notPaused {
+./horizon/contracts/staking/HorizonStaking.sol:464:    function setAllowedLockedVerifier(address verifier, bool allowed) external override onlyGovernor {
+./horizon/contracts/staking/HorizonStaking.sol:470:    function setDelegationSlashingEnabled() external override onlyGovernor {
+./horizon/contracts/staking/HorizonStaking.sol:476:    function setMaxThawingPeriod(uint64 maxThawingPeriod) external override onlyGovernor {
+./horizon/contracts/staking/HorizonStaking.sol:486:    function setOperator(address verifier, address operator, bool allowed) external override notPaused {
+./horizon/contracts/utilities/Authorizable.sol:76:    function authorizeSigner(address signer, uint256 proofDeadline, bytes calldata proof) external {
+./horizon/contracts/utilities/Authorizable.sol:92:    function thawSigner(address signer) external onlyAuthorized(signer) {
+./horizon/contracts/utilities/Authorizable.sol:99:    function cancelThawSigner(address signer) external onlyAuthorized(signer) {
+./horizon/contracts/utilities/Authorizable.sol:108:    function revokeAuthorizedSigner(address signer) external onlyAuthorized(signer) {
+./issuance/contracts/agreement/RecurringAgreementHelper.sol:201:    function reconcileAll() external returns (uint256 removed) {
+./issuance/contracts/agreement/RecurringAgreementManager.sol:246:    function initialize(address governor) external virtual initializer {
+./issuance/contracts/agreement/RecurringAgreementManager.sol:279:    function beforeIssuanceAllocationChange() external virtual override {}
+./issuance/contracts/agreement/RecurringAgreementManager.sol:388:    function emergencyClearEligibilityOracle() external override onlyRole(PAUSE_ROLE) {
+./issuance/contracts/agreement/RecurringAgreementManager.sol:394:    function emergencyRevokeRole(bytes32 role, address account) external override onlyRole(PAUSE_ROLE) {
+./issuance/contracts/agreement/RecurringAgreementManager.sol:430:    function setEscrowBasis(EscrowBasis basis) external onlyRole(OPERATOR_ROLE) {
+./issuance/contracts/agreement/RecurringAgreementManager.sol:440:    function setMinOnDemandBasisThreshold(uint8 threshold) external onlyRole(OPERATOR_ROLE) {
+./issuance/contracts/agreement/RecurringAgreementManager.sol:450:    function setMinFullBasisMargin(uint8 margin) external onlyRole(OPERATOR_ROLE) {
+./issuance/contracts/agreement/RecurringAgreementManager.sol:460:    function setMinThawFraction(uint8 fraction) external onlyRole(OPERATOR_ROLE) {
+./issuance/contracts/agreement/RecurringAgreementManager.sol:470:    function setMinResidualEscrowFactor(uint8 value) external onlyRole(OPERATOR_ROLE) {
+./issuance/contracts/agreement/RecurringAgreementManager.sol:482:    function setProviderEligibilityOracle(IProviderEligibility oracle) external onlyRole(GOVERNOR_ROLE) {
+./issuance/contracts/allocate/DirectAllocation.sol:96:    function initialize(address governor) external virtual initializer {
+./issuance/contracts/allocate/DirectAllocation.sol:117:    function sendTokens(address to, uint256 amount) external override onlyRole(OPERATOR_ROLE) whenNotPaused {
+./issuance/contracts/allocate/DirectAllocation.sol:127:    function beforeIssuanceAllocationChange() external virtual override {}
+./issuance/contracts/allocate/IssuanceAllocator.sol:308:    function initialize(address _governor) external virtual initializer {
+./issuance/contracts/allocate/IssuanceAllocator.sol:357:    function distributeIssuance() external override returns (uint256) {
+./issuance/contracts/allocate/IssuanceAllocator.sol:427:    function distributePendingIssuance() external override onlyRole(GOVERNOR_ROLE) nonReentrant returns (uint256) {
+./issuance/contracts/allocate/IssuanceAllocator.sol:644:    function setSelfMintingEventMode(SelfMintingEventMode newMode) external onlyRole(GOVERNOR_ROLE) returns (bool) {
+./issuance/contracts/allocate/IssuanceAllocator.sol:701:    function notifyTarget(address target) external override onlyRole(GOVERNOR_ROLE) nonReentrant returns (bool) {
+./issuance/contracts/common/BaseUpgradeable.sol:141:    function pause() external override onlyRole(PAUSE_ROLE) {
+./issuance/contracts/common/BaseUpgradeable.sol:148:    function unpause() external override onlyRole(PAUSE_ROLE) {
+./issuance/contracts/common/IGraphToken.sol:20:    function mint(address to, uint256 amount) external;
+./issuance/contracts/eligibility/RewardsEligibilityHelper.sol:36:    function removeExpiredIndexers(address[] calldata indexers) external returns (uint256 gone) {
+./issuance/contracts/eligibility/RewardsEligibilityHelper.sol:42:    function removeExpiredIndexers() external returns (uint256 gone) {
+./issuance/contracts/eligibility/RewardsEligibilityHelper.sol:49:    function removeExpiredIndexers(uint256 offset, uint256 count) external returns (uint256 gone) {
+./issuance/contracts/eligibility/RewardsEligibilityOracle.sol:121:    function initialize(address governor) external virtual initializer {
+./issuance/contracts/eligibility/RewardsEligibilityOracle.sol:163:    function setEligibilityPeriod(uint256 eligibilityPeriod) external override onlyRole(OPERATOR_ROLE) returns (bool) {
+./issuance/contracts/eligibility/RewardsEligibilityOracle.sol:205:    function setEligibilityValidation(bool enabled) external override onlyRole(OPERATOR_ROLE) returns (bool) {
+./issuance/contracts/eligibility/RewardsEligibilityOracle.sol:269:    function removeExpiredIndexer(address indexer) external override returns (bool gone) {
+./subgraph-service/contracts/DisputeManager.sol:157:    function createQueryDispute(bytes calldata attestationData) external override returns (bytes32) {
+./subgraph-service/contracts/DisputeManager.sol:252:    function rejectDispute(bytes32 disputeId) external override onlyArbitrator onlyPendingDispute(disputeId) {
+./subgraph-service/contracts/DisputeManager.sol:259:    function drawDispute(bytes32 disputeId) external override onlyArbitrator onlyPendingDispute(disputeId) {
+./subgraph-service/contracts/DisputeManager.sol:269:    function cancelDispute(bytes32 disputeId) external override onlyFisherman(disputeId) onlyPendingDispute(disputeId) {
+./subgraph-service/contracts/DisputeManager.sol:282:    function setArbitrator(address newArbitrator) external override onlyOwner {
+./subgraph-service/contracts/DisputeManager.sol:287:    function setDisputePeriod(uint64 newDisputePeriod) external override onlyOwner {
+./subgraph-service/contracts/DisputeManager.sol:292:    function setDisputeDeposit(uint256 newDisputeDeposit) external override onlyOwner {
+./subgraph-service/contracts/DisputeManager.sol:297:    function setFishermanRewardCut(uint32 fishermanRewardCut_) external override onlyOwner {
+./subgraph-service/contracts/DisputeManager.sol:302:    function setMaxSlashingCut(uint32 maxSlashingCut_) external override onlyOwner {
+./subgraph-service/contracts/DisputeManager.sol:307:    function setSubgraphService(address newSubgraphService) external override onlyOwner {
+./subgraph-service/contracts/libraries/IndexingAgreement.sol:434:    function cancel(StorageManager storage self, address indexer, bytes16 agreementId) external {
+./subgraph-service/contracts/libraries/IndexingAgreement.sol:461:    function onCloseAllocation(StorageManager storage self, address _allocationId, bool _blockIfActive) external {
+./subgraph-service/contracts/libraries/IndexingAgreement.sol:494:    function cancelByPayer(StorageManager storage self, bytes16 agreementId) external {
+./subgraph-service/contracts/SubgraphService.sol:134:    function register(address indexer, bytes calldata data) external override enforceService(indexer, VALID_PROVISION) {
+./subgraph-service/contracts/SubgraphService.sol:229:    function stopService(address indexer, bytes calldata data) external override enforceService(indexer, REGISTERED) {
+./subgraph-service/contracts/SubgraphService.sol:307:    function slash(address indexer, bytes calldata data) external override onlyDisputeManager {
+./subgraph-service/contracts/SubgraphService.sol:314:    function closeStaleAllocation(address allocationId) external override whenNotPaused {
+./subgraph-service/contracts/SubgraphService.sol:332:    function setPauseGuardian(address pauseGuardian, bool allowed) external override onlyOwner {
+./subgraph-service/contracts/SubgraphService.sol:337:    function setPaymentsDestination(address paymentsDestination_) external override {
+./subgraph-service/contracts/SubgraphService.sol:342:    function setMinimumProvisionTokens(uint256 minimumProvisionTokens) external override onlyOwner {
+./subgraph-service/contracts/SubgraphService.sol:347:    function setDelegationRatio(uint32 delegationRatio) external override onlyOwner {
+./subgraph-service/contracts/SubgraphService.sol:352:    function setStakeToFeesRatio(uint256 stakeToFeesRatio_) external override onlyOwner {
+./subgraph-service/contracts/SubgraphService.sol:357:    function setMaxPOIStaleness(uint256 maxPoiStaleness_) external override onlyOwner {
+./subgraph-service/contracts/SubgraphService.sol:362:    function setCurationCut(uint256 curationCut) external override onlyOwner {
+./subgraph-service/contracts/SubgraphService.sol:369:    function setIndexingFeesCut(uint256 indexingFeesCut_) external override onlyOwner {
+./subgraph-service/contracts/SubgraphService.sol:376:    function setBlockClosingAllocationWithActiveAgreement(bool enabled) external override onlyOwner {
+./subgraph-service/contracts/SubgraphService.sol:453:    function cancelIndexingAgreement(address indexer, bytes16 agreementId) external enforceService(indexer, DEFAULT) {
+./subgraph-service/contracts/SubgraphService.sol:471:    function cancelIndexingAgreementByPayer(bytes16 agreementId) external whenNotPaused {
+./token-distribution/contracts/GraphTokenDistributor.sol:63:    function deposit(uint256 _amount) external {
+./token-distribution/contracts/GraphTokenDistributor.sol:75:    function addBeneficiaryTokens(address _account, uint256 _amount) external onlyOwner {
+./token-distribution/contracts/GraphTokenDistributor.sol:84:    function addBeneficiaryTokensMulti(address[] calldata _accounts, uint256[] calldata _amounts) external onlyOwner {
+./token-distribution/contracts/GraphTokenDistributor.sol:96:    function subBeneficiaryTokens(address _account, uint256 _amount) external onlyOwner {
+./token-distribution/contracts/GraphTokenDistributor.sol:105:    function subBeneficiaryTokensMulti(address[] calldata _accounts, uint256[] calldata _amounts) external onlyOwner {
+./token-distribution/contracts/GraphTokenDistributor.sol:128:    function setLocked(bool _locked) external onlyOwner {
+./token-distribution/contracts/GraphTokenDistributor.sol:138:    function withdraw(uint256 _amount) external onlyOwner {
+./token-distribution/contracts/GraphTokenDistributor.sol:148:    function claim() external whenNotLocked {
+./token-distribution/contracts/GraphTokenDistributor.sol:156:    function claimTo(address _to) public whenNotLocked {
+./token-distribution/contracts/GraphTokenLock.sol:146:    function changeBeneficiary(address _newBeneficiary) external onlyBeneficiary {
+./token-distribution/contracts/GraphTokenLock.sol:156:    function acceptLock() external onlyBeneficiary {
+./token-distribution/contracts/GraphTokenLock.sol:165:    function cancelLock() external onlyOwner {
+./token-distribution/contracts/GraphTokenLock.sol:348:    function release() external override onlyBeneficiary {
+./token-distribution/contracts/GraphTokenLock.sol:364:    function withdrawSurplus(uint256 _amount) external override onlyBeneficiary {
+./token-distribution/contracts/GraphTokenLock.sol:377:    function revoke() external override onlyOwner {
+./token-distribution/contracts/GraphTokenLockManager.sol:85:    function setMasterCopy(address _masterCopy) public override onlyOwner {
+./token-distribution/contracts/GraphTokenLockManager.sol:166:    function deposit(uint256 _amount) external override {
+./token-distribution/contracts/GraphTokenLockManager.sol:177:    function withdraw(uint256 _amount) external override onlyOwner {
+./token-distribution/contracts/GraphTokenLockManager.sol:189:    function addTokenDestination(address _dst) external override onlyOwner {
+./token-distribution/contracts/GraphTokenLockManager.sol:199:    function removeTokenDestination(address _dst) external override onlyOwner {
+./token-distribution/contracts/GraphTokenLockManager.sol:233:    function setAuthFunctionCall(string calldata _signature, address _target) external override onlyOwner {
+./token-distribution/contracts/GraphTokenLockManager.sol:242:    function unsetAuthFunctionCall(string calldata _signature) external override onlyOwner {
+./token-distribution/contracts/GraphTokenLockWallet.sol:83:    function setManager(address _newManager) external onlyOwner {
+./token-distribution/contracts/GraphTokenLockWallet.sol:107:    function approveProtocol() external onlyBeneficiary {
+./token-distribution/contracts/GraphTokenLockWallet.sol:120:    function revokeProtocol() external onlyBeneficiary {
+./token-distribution/contracts/IGraphTokenLock.sol:50:    function release() external;
+./token-distribution/contracts/IGraphTokenLock.sol:52:    function withdrawSurplus(uint256 _amount) external;
+./token-distribution/contracts/IGraphTokenLock.sol:54:    function revoke() external;
+./token-distribution/contracts/IGraphTokenLockManager.sol:16:    function setMasterCopy(address _masterCopy) external;
+./token-distribution/contracts/IGraphTokenLockManager.sol:32:    function token() external returns (IERC20);
+./token-distribution/contracts/IGraphTokenLockManager.sol:34:    function deposit(uint256 _amount) external;
+./token-distribution/contracts/IGraphTokenLockManager.sol:36:    function withdraw(uint256 _amount) external;
+./token-distribution/contracts/IGraphTokenLockManager.sol:40:    function addTokenDestination(address _dst) external;
+./token-distribution/contracts/IGraphTokenLockManager.sol:42:    function removeTokenDestination(address _dst) external;
+./token-distribution/contracts/IGraphTokenLockManager.sol:50:    function setAuthFunctionCall(string calldata _signature, address _target) external;
+./token-distribution/contracts/IGraphTokenLockManager.sol:52:    function unsetAuthFunctionCall(string calldata _signature) external;
+./token-distribution/contracts/IGraphTokenLockManager.sol:54:    function setAuthFunctionCallMany(string[] calldata _signatures, address[] calldata _targets) external;
+./token-distribution/contracts/L1GraphTokenLockTransferTool.sol:129:    function initialize(address _owner) external initializer {
+./token-distribution/contracts/L1GraphTokenLockTransferTool.sol:138:    function setL2LockManager(address _l1LockManager, address _l2LockManager) external onlyOwner {
+./token-distribution/contracts/L1GraphTokenLockTransferTool.sol:148:    function setL2WalletOwner(address _l1WalletOwner, address _l2WalletOwner) external onlyOwner {
+./token-distribution/contracts/L1GraphTokenLockTransferTool.sol:160:    function depositETH(address _tokenLock) external payable {
+./token-distribution/contracts/L1GraphTokenLockTransferTool.sol:173:    function withdrawETH(address _destination, uint256 _amount) external {
+./token-distribution/contracts/L1GraphTokenLockTransferTool.sol:191:    function pullETH(address _tokenLock, uint256 _amount) external {
+./token-distribution/contracts/L1GraphTokenLockTransferTool.sol:304:    function setL2WalletAddressManually(address _l2Wallet) external {
+./token-distribution/contracts/L2GraphTokenLockManager.sol:109:    function onTokenTransfer(address _from, uint256 _amount, bytes calldata _data) external override onlyL2Gateway {
+./token-distribution/contracts/L2GraphTokenLockTransferTool.sol:61:    function withdrawToL1Locked(uint256 _amount) external {
+./token-distribution/contracts/Ownable.sol:60:    function renounceOwnership() external virtual onlyOwner {
+./token-distribution/contracts/Ownable.sol:69:    function transferOwnership(address newOwner) external virtual onlyOwner {
+./token-distribution/contracts/tests/arbitrum/IBridge.sol:60:    function setInbox(address inbox, bool enabled) external;
+./token-distribution/contracts/tests/arbitrum/IBridge.sol:62:    function setOutbox(address inbox, bool enabled) external;
+./token-distribution/contracts/tests/arbitrum/IInbox.sol:35:    function sendL2Message(bytes calldata messageData) external returns (uint256);
+./token-distribution/contracts/tests/arbitrum/IInbox.sol:80:    function depositEth(uint256 maxSubmissionCost) external payable returns (uint256);
+./token-distribution/contracts/tests/arbitrum/IInbox.sol:84:    function pauseCreateRetryables() external;
+./token-distribution/contracts/tests/arbitrum/IInbox.sol:86:    function unpauseCreateRetryables() external;
+./token-distribution/contracts/tests/arbitrum/IInbox.sol:88:    function startRewriteAddress() external;
+./token-distribution/contracts/tests/arbitrum/IInbox.sol:90:    function stopRewriteAddress() external;
+./token-distribution/contracts/tests/BridgeMock.sol:72:    function setInbox(address _inbox, bool _enabled) external override {
+./token-distribution/contracts/tests/BridgeMock.sol:82:    function setOutbox(address _outbox, bool _enabled) external override {
+./token-distribution/contracts/tests/GraphTokenMock.sol:32:    function bridgeMint(address _to, uint256 _amount) external {
+./token-distribution/contracts/tests/GraphTokenMock.sol:42:    function bridgeBurn(address _from, uint256 _amount) external {
+./token-distribution/contracts/tests/InboxMock.sol:30:    function sendL2Message(bytes calldata _messageData) external override returns (uint256) {
+./token-distribution/contracts/tests/InboxMock.sol:40:    function setBridge(address _bridge) external {
+./token-distribution/contracts/tests/InboxMock.sol:142:    function depositEth(uint256) external payable override returns (uint256) {
+./token-distribution/contracts/tests/StakingMock.sol:73:    function stake(uint256 _tokens) external {
+./token-distribution/contracts/tests/StakingMock.sol:82:    function stakeTo(address _indexer, uint256 _tokens) public {
+./token-distribution/contracts/tests/StakingMock.sol:99:    function unstake(uint256 _tokens) external {
+./token-distribution/contracts/tests/StakingMock.sol:125:    function withdraw() external {

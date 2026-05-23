@@ -1,0 +1,43 @@
+{
+  "title": "The Graph Protocol Architecture",
+  "nodes": [
+    {"id": "users", "label": "Users", "subtitle": "curators / delegators / payers", "type": "actor", "row": 0},
+    {"id": "indexers", "label": "Indexers", "subtitle": "service providers", "type": "actor", "row": 0},
+    {"id": "admins", "label": "Governor", "subtitle": "owner / registry", "type": "actor", "row": 0},
+    {"id": "staking", "label": "Staking", "subtitle": "Legacy + Horizon", "type": "protocol", "row": 1},
+    {"id": "curation", "label": "Curation", "subtitle": "GCS / signal", "type": "protocol", "row": 1},
+    {"id": "payments", "label": "Payments", "subtitle": "Escrow / collectors", "type": "protocol", "row": 1},
+    {"id": "subgraph", "label": "SubgraphService", "subtitle": "allocations / agreements", "type": "protocol", "row": 2},
+    {"id": "disputes", "label": "Disputes", "subtitle": "slash / arbitrate", "type": "protocol", "row": 2},
+    {"id": "rewards", "label": "Rewards", "subtitle": "issuance / reclaim", "type": "protocol", "row": 2},
+    {"id": "bridge", "label": "GRT Bridge", "subtitle": "L1/L2 gateways", "type": "protocol", "row": 3},
+    {"id": "locks", "label": "Token Locks", "subtitle": "vesting / forwarding", "type": "protocol", "row": 3},
+    {"id": "arbitrum", "label": "Arbitrum", "subtitle": "inbox / outbox", "type": "external", "row": 4},
+    {"id": "grt", "label": "GRT", "subtitle": "token", "type": "external", "row": 4}
+  ],
+  "edges": [
+    {"from": "users", "to": "curation", "label": "signal"},
+    {"from": "users", "to": "payments", "label": "fund escrow"},
+    {"from": "indexers", "to": "staking", "label": "stake"},
+    {"from": "admins", "to": "staking", "label": "configure"},
+    {"from": "staking", "to": "subgraph", "label": "provision"},
+    {"from": "payments", "to": "subgraph", "label": "collect"},
+    {"from": "curation", "to": "rewards", "label": "signal feed"},
+    {"from": "subgraph", "to": "disputes", "label": "challenge"},
+    {"from": "disputes", "to": "staking", "label": "slash"},
+    {"from": "rewards", "to": "staking", "label": "mint rewards"},
+    {"from": "staking", "to": "bridge", "label": "migrate"},
+    {"from": "locks", "to": "bridge", "label": "locked GRT"},
+    {"from": "bridge", "to": "arbitrum", "label": "messages"},
+    {"from": "bridge", "to": "grt", "label": "mint burn"},
+    {"from": "payments", "to": "grt", "label": "transfer"},
+    {"from": "curation", "to": "grt", "label": "reserve"}
+  ],
+  "groups": [
+    {"label": "Actors", "nodes": ["users", "indexers", "admins"]},
+    {"label": "Core Accounting", "nodes": ["staking", "curation", "payments"]},
+    {"label": "Service Layer", "nodes": ["subgraph", "disputes", "rewards"]},
+    {"label": "Migration", "nodes": ["bridge", "locks"]},
+    {"label": "External", "nodes": ["arbitrum", "grt"]}
+  ]
+}

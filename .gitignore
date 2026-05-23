@@ -1,0 +1,32 @@
+# Local tool binaries and generated dependencies
+.tools/
+node_modules/
+**/node_modules/
+
+# Build/cache output
+cache/
+cache_forge/
+out/
+build/
+coverage/
+lcov.info
+*.lcov
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Generated package manager state that should not be hand-edited
+**/.pnpm-store/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Nested target build artifacts
+targets/thegraph/contracts/packages/*/cache_forge/
+targets/thegraph/contracts/packages/*/build/
+targets/thegraph/contracts/packages/*/coverage/

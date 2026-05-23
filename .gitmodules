@@ -1,0 +1,9 @@
+[submodule "skills"]
+	path = skills
+	url = https://github.com/pashov/skills.git
+[submodule "targets/thegraph/contracts"]
+	path = targets/thegraph/contracts
+	url = https://github.com/graphprotocol/contracts.git
+[submodule "targets/thegraph/token-distribution"]
+	path = targets/thegraph/token-distribution
+	url = https://github.com/graphprotocol/token-distribution.git
